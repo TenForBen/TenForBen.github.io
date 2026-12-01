@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lok Sabha Weather — TENFORBEN Station</title>
+  <link rel="stylesheet" href="../../../style.css" />
+  <link rel="stylesheet" href="../../style.css" />
+  <link rel="stylesheet" href="../shared/assembly.css?v=4" />
+  <link rel="stylesheet" href="lokSabha.css?v=2" />
+</head>
+<body>
+  <header class="sh-header">
+    <div class="sh-brand">TENFORBEN // STATION — Lok Sabha Weather</div>
+    <div class="sh-header-links">
+      <a class="sh-back-link" href="../assemblyWeather.html">&larr; Assembly Weather</a>
+      <a class="sh-back-link" href="../../highAltitude.html">High Altitude</a>
+      <a class="sh-back-link" href="../../../../weatherGame/geoStreakGame.html">GeoStreak</a>
+      <a class="sh-back-link" href="../../../../index.html">&larr; Weather.JS</a>
+    </div>
+  </header>
+
+  <main class="sh-main ka-main">
+    <p class="sh-sub">
+      Every Lok Sabha constituency with its current MP, and the weather at three
+      points: its main town, its highest point and its lowest point.
+    </p>
+    <p class="sh-count" id="lsCount"></p>
+    <p class="sh-updated" id="lsUpdated"></p>
+    <p class="sh-updated">Local time (IST): <span class="sh-local-time" id="lsClock"></span></p>
+
+    <div class="sh-toolbar">
+      <button type="button" id="lsRefresh" class="sh-btn">&#8635; Get current weather</button>
+      <span class="sh-status" id="lsStatus"></span>
+    </div>
+
+    <div class="sh-toolbar ka-filters">
+      <div class="ka-chips" id="lsChips"></div>
+      <select id="lsZone" class="ka-select" aria-label="Filter by zone"></select>
+      <select id="lsState" class="ka-select" aria-label="Filter by state"></select>
+      <div class="ka-sort">
+        <select id="lsSort" class="ka-select" aria-label="Sort by"></select>
+        <button type="button" id="lsSortDir" class="ka-chip ka-sort-dir" aria-label="Reverse sort order"></button>
+      </div>
+    </div>
+
+    <p class="ha-mobile-hint">Tap a seat to see the rest of its details.</p>
+
+    <div class="sh-table-wrap ha-table-wrap ls-table-wrap">
+      <table class="sh-table">
+        <thead>
+          <tr>
+            <th data-sort-key="order">No.</th>
+            <th data-sort-key="constituency">Constituency</th>
+            <th data-sort-key="temp">Town Temp</th>
+            <th data-sort-key="high">Highest Point</th>
+            <th data-sort-key="low">Lowest Point</th>
+            <th data-sort-key="altitude">Town Altitude</th>
+            <th data-sort-key="readingAt">Reading Taken At</th>
+            <th data-sort-key="state">State</th>
+            <th data-sort-key="mp">MP</th>
+            <th data-sort-key="alliance">Alliance</th>
+            <th>Town</th>
+            <th data-sort-key="sunrise">Sunrise</th>
+            <th data-sort-key="sunset">Sunset</th>
+            <th data-sort-key="dayLength">Day Length</th>
+          </tr>
+        </thead>
+        <tbody id="lsBody">
+          <tr><td colspan="14" class="sh-loading">Loading seats&hellip;</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="ha-cards" id="lsCards"><p class="sh-loading">Loading seats&hellip;</p></div>
+
+    <p class="sh-updated ka-source">
+      MPs: Wikipedia,
+      <a href="https://en.wikipedia.org/wiki/List_of_members_of_the_18th_Lok_Sabha" target="_blank" rel="noopener">List of members of the 18th Lok Sabha</a>
+      (current members, by-elections included). Boundaries:
+      <a href="https://github.com/datameet/maps/tree/master/parliamentary-constituencies" target="_blank" rel="noopener">DataMeet</a> (CC0).
+      Weather and altitudes: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a>.
+      Highest and lowest points are approximate, from a grid sampled inside each boundary. See the <a href="README.md">README</a>.
+    </p>
+  </main>
+
+  <script src="lokSabhaWeather.js?v=1"></script>
+  <script src="lokSabha.js?v=1"></script>
+</body>
+</html>
