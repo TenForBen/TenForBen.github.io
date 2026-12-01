@@ -16,29 +16,85 @@ function escapeHtml(str) {
   }[ch]));
 }
 
-const map = L.map("smMap", { worldCopyJump: true }).setView([46, 12], 4);
+const map = L.map("smMap", { worldCopyJump: true }).setView([48, 9], 5);
 
-L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
-  attribution: "&copy; OpenStreetMap contributors",
-  maxZoom: 18,
-}).addTo(map);
+// Base maps. Real Apple Maps (MapKit JS) needs a paid Apple Developer
+// account and a signed token, so the default is CARTO's free "Voyager"
+// style, the closest no-key look to it: soft colours, quiet labels.
+// The switcher (top right) adds Esri's street map and satellite imagery.
+const BASE_MAPS = {
+  "Map": L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", {
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>',
+    subdomains: "abcd",
+    maxZoom: 20,
+  }),
+  "Streets": L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}", {
+    attribution: "Tiles &copy; Esri",
+    maxZoom: 19,
+  }),
+  "Satellite": L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}", {
+    attribution: "Tiles &copy; Esri, Maxar, Earthstar Geographics",
+    maxZoom: 19,
+  }),
+};
+BASE_MAPS["Map"].addTo(map);
 
-const markerCluster = L.markerClusterGroup({ maxClusterRadius: 40 });
+// Pins and clusters look like Apple Photos' map: a rounded photo thumbnail
+// with a pointer, and a cluster shows one of its stadiums' photos plus a
+// count badge. Photos come from each stadium's `image` in stadiums.json.
+const PIN_SIZE = 54;
+const CLUSTER_SIZE = 64;
 
-// Country-shading style: visited countries get a solid highlight; every
-// other country is nearly invisible (not removed — its outline still
-// gives the map shape) rather than not rendered at all.
+function photoIconHtml(stadium, count) {
+  const img = stadium && stadium.image
+    ? `<img src="${escapeHtml(stadium.image)}" alt="" loading="lazy" onerror="this.remove()">`
+    : "";
+  const badge = count ? `<span class="sm-photo-count">${count}</span>` : "";
+  return `<div class="sm-photo-frame">${img}<span class="sm-photo-fallback">&#9917;</span>${badge}</div>`;
+}
+
+function photoIcon(stadium) {
+  return L.divIcon({
+    className: "sm-photo-pin",
+    html: photoIconHtml(stadium, 0),
+    iconSize: [PIN_SIZE, PIN_SIZE],
+    iconAnchor: [PIN_SIZE / 2, PIN_SIZE + 8], // tip of the pointer under the photo
+    popupAnchor: [0, -PIN_SIZE - 8],
+  });
+}
+
+const markerCluster = L.markerClusterGroup({
+  maxClusterRadius: 60,
+  showCoverageOnHover: false,
+  iconCreateFunction: (cluster) => {
+    // The photo of the first stadium in the cluster that has one.
+    const children = cluster.getAllChildMarkers();
+    const withPhoto = children.find((m) => m.options.stadium && m.options.stadium.image);
+    const stadium = (withPhoto || children[0]).options.stadium;
+    return L.divIcon({
+      className: "sm-photo-pin sm-photo-cluster",
+      html: photoIconHtml(stadium, cluster.getChildCount()),
+      iconSize: [CLUSTER_SIZE, CLUSTER_SIZE],
+      iconAnchor: [CLUSTER_SIZE / 2, CLUSTER_SIZE + 8],
+    });
+  },
+});
+
+L.control.layers(BASE_MAPS, null, { position: "topright" }).addTo(map);
+
+// Country shading: a light tint for countries with a visited stadium, so
+// the base map still shows through; every other country is left untouched.
 const VISITED_STYLE = {
   fillColor: "#f0b429",
-  fillOpacity: 0.45,
-  color: "#f0b429",
+  fillOpacity: 0.16,
+  color: "#d99a0b",
   weight: 1,
+  opacity: 0.6,
 };
 const UNVISITED_STYLE = {
-  fillColor: "#1b2a4a",
-  fillOpacity: 0.15,
-  color: "#1b2a4a",
-  weight: 0.5,
+  fillOpacity: 0,
+  opacity: 0,
+  weight: 0,
 };
 
 function buildCountryPopupHtml(countryName, stadiumsInCountry) {
@@ -62,6 +118,7 @@ function buildStadiumPopupHtml(stadium) {
   const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${stadium.lat},${stadium.lon}`;
   return `
     <div class="sm-popup-stadium">
+      ${stadium.image ? `<img class="sm-popup-photo" src="${escapeHtml(stadium.image)}" alt="" loading="lazy" onerror="this.remove()">` : ""}
       <h4>${escapeHtml(stadium.name)}</h4>
       ${club}
       <p>${escapeHtml(stadium.city)}${stadium.region ? `, ${escapeHtml(stadium.region)}` : ""}, ${escapeHtml(stadium.country)}</p>
@@ -95,13 +152,13 @@ Promise.all([
             .setContent(buildCountryPopupHtml(feature.properties.name, stadiumsInCountry))
             .openOn(map);
         });
-        layer.on("mouseover", () => layer.setStyle({ fillOpacity: 0.65 }));
+        layer.on("mouseover", () => layer.setStyle({ fillOpacity: 0.32 }));
         layer.on("mouseout", () => layer.setStyle({ fillOpacity: VISITED_STYLE.fillOpacity }));
       },
     }).addTo(map);
 
     stadiums.forEach((s) => {
-      const marker = L.marker([s.lat, s.lon]);
+      const marker = L.marker([s.lat, s.lon], { icon: photoIcon(s), stadium: s, title: s.name });
       marker.bindPopup(buildStadiumPopupHtml(s));
       markerCluster.addLayer(marker);
     });
