@@ -18,7 +18,8 @@
     rel="stylesheet"
     href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css"
   />
-  <link rel="stylesheet" href="style.css?v=2" />
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.1/dist/maplibre-gl.css" />
+  <link rel="stylesheet" href="style.css?v=5" />
 </head>
 <body>
   <header class="sm-header">
@@ -37,7 +38,8 @@
     Shaded countries have at least one visited stadium — click a country for
     the list, or a photo for details. Switch map style top right. Map data &copy;
     <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>
-    contributors, tiles &copy; <a href="https://carto.com/attributions" target="_blank" rel="noopener">CARTO</a> / Esri.
+    contributors; map style <a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a> /
+    <a href="https://www.openmaptiles.org/" target="_blank" rel="noopener">OpenMapTiles</a>; Streets and Satellite &copy; Esri.
   </footer>
 
   <script
@@ -46,6 +48,9 @@
     crossorigin=""
   ></script>
   <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
-  <script src="app.js?v=2"></script>
+  <!-- OpenFreeMap's vector map, drawn by MapLibre inside Leaflet. -->
+  <script src="https://unpkg.com/maplibre-gl@5.6.1/dist/maplibre-gl.js"></script>
+  <script src="https://unpkg.com/@maplibre/maplibre-gl-leaflet@0.1.3/leaflet-maplibre-gl.js"></script>
+  <script src="app.js?v=7"></script>
 </body>
 </html>

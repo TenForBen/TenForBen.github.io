@@ -16,17 +16,37 @@ function escapeHtml(str) {
   }[ch]));
 }
 
-const map = L.map("smMap", { worldCopyJump: true }).setView([48, 9], 5);
+// maxZoom is set here because the clustering plugin needs one and the
+// vector base map (unlike a tile layer) doesn't supply it.
+const map = L.map("smMap", { worldCopyJump: true, maxZoom: 19 }).setView([48, 9], 5);
 
 // Base maps. Real Apple Maps (MapKit JS) needs a paid Apple Developer
-// account and a signed token, so the default is CARTO's free "Voyager"
-// style, the closest no-key look to it: soft colours, quiet labels.
-// The switcher (top right) adds Esri's street map and satellite imagery.
+// account and a signed token, so the default is OpenFreeMap's "Liberty"
+// style: free, no key, no usage limits, and close to the Apple look (green
+// parks and forests, blue water, clean labels). It's a vector map, drawn by
+// MapLibre inside Leaflet via the maplibre-gl-leaflet plugin, so the pins,
+// clusters and country layer below work as before. (CARTO's free tiles were
+// tried first, but they now show "API KEY REQUIRED".) The switcher (top
+// right) adds Esri's street map and satellite imagery.
+// Keep the vector map lined up with Leaflet's own layers when the map's
+// size changes (window resize, or #smMap's flex height settling after
+// start-up). The plugin's own resize handler resizes its container without
+// telling MapLibre and only realigns after an animation frame, which can
+// leave the base map tens of pixels off the pins and country shading. This
+// replaces it on the prototype, before the layer is created, because the
+// layer registers its handlers when it's added to the map.
+L.MaplibreGL.prototype._resize = function () {
+  const gl = this._glMap;
+  if (!this._map || !gl) return;
+  this._resizeContainer();
+  gl.resize();
+  this._update();
+};
+
 const BASE_MAPS = {
-  "Map": L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", {
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>',
-    subdomains: "abcd",
-    maxZoom: 20,
+  "Map": L.maplibreGL({
+    style: "https://tiles.openfreemap.org/styles/liberty",
+    attribution: '<a href="https://openfreemap.org">OpenFreeMap</a> &copy; <a href="https://www.openmaptiles.org/">OpenMapTiles</a> Data from <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
   }),
   "Streets": L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}", {
     attribution: "Tiles &copy; Esri",
@@ -38,6 +58,15 @@ const BASE_MAPS = {
   }),
 };
 BASE_MAPS["Map"].addTo(map);
+
+// Leaflet itself only re-measures on a window resize; also watch #smMap, whose
+// flex height can change after start-up (e.g. the footer re-wrapping).
+if (window.ResizeObserver) {
+  new ResizeObserver(() => map.invalidateSize({ pan: false })).observe(document.getElementById("smMap"));
+}
+window.addEventListener("load", () => map.invalidateSize({ pan: false }));
+
+
 
 // Pins and clusters look like Apple Photos' map: a rounded photo thumbnail
 // with a pointer, and a cluster shows one of its stadiums' photos plus a

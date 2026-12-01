@@ -55,8 +55,10 @@ request fails, the cards just show no weather. Linked from the map's header and 
 `stadiums.json` was compiled from a plain list of 108 stadium names (110
 since 2026-10-27, with Bournemouth's Vitality Stadium and Catania's Stadio
 Angelo Massimino; 115 since 2026-11-08, with KAA Gent, Alemannia Aachen,
-Club Brugge, USL Dunkerque and Lille, whose coordinates come from their
-Wikipedia articles) — most
+Club Brugge, USL Dunkerque and Lille; 121 since 2026-12-01, with
+Portsmouth's Fratton Park, the London Stadium, the Tottenham Hotspur
+Stadium, Turf Moor, Ewood Park and Halifax's The Shay; all eleven with
+coordinates from their Wikipedia articles) — most
 coordinates are placed from general knowledge of each ground's city/area,
 **not** geocoded against an authoritative source. Confidence is high for
 major, well-documented grounds (the Emirates, Camp Nou, Anfield, San Siro,
