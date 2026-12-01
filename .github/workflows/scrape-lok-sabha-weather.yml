@@ -1,0 +1,44 @@
+name: Scrape Lok Sabha weather
+
+on:
+  # Twice a day, at 13:30 and 04:30 IST. GitHub's cron runs in UTC
+  # (IST = UTC+5:30), so:
+  #   13:30 IST = 08:00 UTC
+  #   04:30 IST = 23:00 UTC (the previous day in UTC)
+  # GitHub may start scheduled runs a few minutes late when it's busy.
+  schedule:
+    - cron: "0 8 * * *"
+    - cron: "0 23 * * *"
+  workflow_dispatch: {} # lets you fire it manually from the Actions tab too
+
+# The default GITHUB_TOKEN is read-only unless a workflow opts into more —
+# this step needs to push the updated weatherData.json back to the repo.
+permissions:
+  contents: write
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      # Open-Meteo: town, highest point and lowest point of every seat in
+      # seats.json, ~100 points per request, so this takes seconds.
+      - name: Run scrapeWeather.js
+        run: node FPL/vannilaWeatherApp/southernHemisphere/highAltitude/assemblyWeather/lokSabha/scrapeWeather.js
+
+      - name: Commit weatherData.json if it changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add FPL/vannilaWeatherApp/southernHemisphere/highAltitude/assemblyWeather/lokSabha/weatherData.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Auto-update Lok Sabha weather snapshot"
+          # The hourly Mangala workflow also pushes to this branch; rebase
+          # onto whatever landed meanwhile so this push isn't rejected.
+          git pull --rebase origin ${{ github.ref_name }}
+          git push origin HEAD:${{ github.ref_name }}

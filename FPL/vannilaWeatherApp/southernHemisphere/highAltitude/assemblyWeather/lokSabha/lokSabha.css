@@ -1,0 +1,38 @@
+/* Lok Sabha table: loaded after ../shared/assembly.css, which styles the
+   12-column assembly table by column position. This table has 14 columns:
+   No. | Constituency | Town Temp | Highest Point | Lowest Point | Town Altitude |
+   Reading Taken At | State | MP | Alliance | Town | Sunrise | Sunset | Day Length.
+   Reset every cell, then mark the data columns. */
+.ls-table-wrap .sh-table td:nth-child(n) {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+  white-space: normal;
+}
+.ls-table-wrap .sh-table td:nth-child(1),
+.ls-table-wrap .sh-table td:nth-child(3),
+.ls-table-wrap .sh-table td:nth-child(4),
+.ls-table-wrap .sh-table td:nth-child(5),
+.ls-table-wrap .sh-table td:nth-child(6),
+.ls-table-wrap .sh-table td:nth-child(7),
+.ls-table-wrap .sh-table td:nth-child(11),
+.ls-table-wrap .sh-table td:nth-child(12),
+.ls-table-wrap .sh-table td:nth-child(13),
+.ls-table-wrap .sh-table td:nth-child(14) {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.85rem;
+  white-space: nowrap;
+  color: #7dd3fc;
+}
+.ls-table-wrap .sh-table td:nth-child(1) { color: #6b7fa8; }
+.ls-table-wrap .sh-table td:nth-child(2),
+.ls-table-wrap .sh-table td:nth-child(8),
+.ls-table-wrap .sh-table td:nth-child(10) { white-space: nowrap; }
+.ls-table-wrap .sh-table th,
+.ls-table-wrap .sh-table td { padding: 9px 10px; }
+
+/* Altitude next to a high/low point temperature. */
+.ls-alt {
+  color: #6b7fa8;
+  font-size: 0.78rem;
+}

@@ -101,6 +101,18 @@
     // the same seats.json / weatherData.json shape, then add an entry here.
     const ASSEMBLIES = [
       {
+        // The national one. Its data has a different shape (seat key per
+        // state + number, three temperatures per seat), hence lokSabha: true.
+        lokSabha: true,
+        state: "India",
+        name: "Lok Sabha",
+        result: "current MPs",
+        href: "lokSabha/lokSabha.html",
+        seats: "lokSabha/seats.json",
+        weather: "lokSabha/weatherData.json",
+        alliances: { NDA: "#fb923c", INDIA: "#60a5fa", Others: "#93a4c3", Vacant: "#4b5d80" },
+      },
+      {
         state: "Kerala",
         name: "Kerala Legislative Assembly",
         result: "2026 result",
@@ -238,9 +250,13 @@
         loadJson(a.seats, []),
         loadJson(a.weather, { generatedAt: null, byNo: {} }),
       ]);
+      const allianceOf = (s) => (s.mp === "Vacant" ? "Vacant" : s.alliance);
+      const tempOf = a.lokSabha
+        ? (s) => (weather.byKey && weather.byKey[s.key] && weather.byKey[s.key].town ? weather.byKey[s.key].town.temp : null)
+        : (s) => (weather.byNo && weather.byNo[s.no] ? weather.byNo[s.no].temp : null);
 
       const counts = {};
-      seats.forEach((s) => { counts[s.alliance] = (counts[s.alliance] || 0) + 1; });
+      seats.forEach((s) => { counts[allianceOf(s)] = (counts[allianceOf(s)] || 0) + 1; });
       const order = Object.keys(counts).sort((x, y) => counts[y] - counts[x]);
       const colorOf = (k) => a.alliances[k] || OTHER_COLOR;
 
@@ -251,7 +267,7 @@
 
       // Warmest / coolest seat in the committed snapshot.
       const temps = seats
-        .map((s) => ({ s, t: weather.byNo && weather.byNo[s.no] ? weather.byNo[s.no].temp : null }))
+        .map((s) => ({ s, t: tempOf(s) }))
         .filter((x) => typeof x.t === "number");
       let weatherHtml = `<div class="aw-weather"><div><small>No weather snapshot yet</small></div></div>`;
       if (temps.length) {
@@ -269,7 +285,7 @@
       return `<a class="aw-card" href="${esc(a.href)}">
         <div class="aw-state">${esc(a.state)}</div>
         <div class="aw-name">${esc(a.name)}</div>
-        <div class="aw-meta">${seats.length} seats · ${esc(a.result)}</div>
+        <div class="aw-meta">${a.lokSabha && seats.length < 543 ? `${seats.length} of 543 seats so far` : `${seats.length} seats`} · ${esc(a.result)}</div>
         <div class="aw-bar">${bar}</div>
         <div class="aw-pills">${pills}</div>
         ${weatherHtml}
@@ -278,8 +294,8 @@
     }
 
     (async () => {
-      document.getElementById("awCount").textContent =
-        `${ASSEMBLIES.length} ${ASSEMBLIES.length === 1 ? "assembly" : "assemblies"}`;
+      const n = ASSEMBLIES.filter((a) => !a.lokSabha).length;
+      document.getElementById("awCount").textContent = `Lok Sabha + ${n} state ${n === 1 ? "assembly" : "assemblies"}`;
       const cards = await Promise.all(ASSEMBLIES.map(cardHtml));
       document.getElementById("awGrid").innerHTML = cards.join("");
     })();
