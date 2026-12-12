@@ -1,309 +1,309 @@
 {
-  "generatedAt": 1796965209,
+  "generatedAt": 1797050889,
   "byIso2": {
     "AO": {
-      "temp": 26.97,
+      "temp": 24.97,
       "description": "light rain",
       "timezone": 3600,
-      "sunrise": 1796964079,
-      "sunset": 1797009534,
-      "dayLengthSeconds": 45455
+      "sunrise": 1797050503,
+      "sunset": 1797095965,
+      "dayLengthSeconds": 45462
     },
     "AR": {
-      "temp": 21.15,
+      "temp": 23.08,
       "description": "clear sky",
       "timezone": -10800,
-      "sunrise": 1796978049,
-      "sunset": 1797029977,
-      "dayLengthSeconds": 51928
+      "sunrise": 1797064460,
+      "sunset": 1797116420,
+      "dayLengthSeconds": 51960
     },
     "AU": {
-      "temp": 30.78,
-      "description": "broken clouds",
+      "temp": 31.07,
+      "description": "overcast clouds",
       "timezone": 39600,
-      "sunrise": 1796928131,
-      "sunset": 1796980259,
-      "dayLengthSeconds": 52128
+      "sunrise": 1797014540,
+      "sunset": 1797066704,
+      "dayLengthSeconds": 52164
     },
     "BO": {
-      "temp": 14.61,
-      "description": "clear sky",
+      "temp": 15.62,
+      "description": "broken clouds",
       "timezone": -14400,
-      "sunrise": 1796981812,
-      "sunset": 1797029518,
-      "dayLengthSeconds": 47706
+      "sunrise": 1797068231,
+      "sunset": 1797115953,
+      "dayLengthSeconds": 47722
     },
     "BW": {
-      "temp": 21.03,
+      "temp": 26.03,
       "description": "clear sky",
       "timezone": 7200,
-      "sunrise": 1796959240,
-      "sunset": 1797008308,
-      "dayLengthSeconds": 49068
+      "sunrise": 1797045656,
+      "sunset": 1797094746,
+      "dayLengthSeconds": 49090
     },
     "BR": {
       "temp": 22.79,
       "description": "clear sky",
       "timezone": -10800,
-      "sunrise": 1796978011,
-      "sunset": 1797024975,
-      "dayLengthSeconds": 46964
+      "sunrise": 1797064431,
+      "sunset": 1797111408,
+      "dayLengthSeconds": 46977
     },
     "BI": {
-      "temp": 18.25,
+      "temp": 18.22,
       "description": "overcast clouds",
       "timezone": 7200,
-      "sunrise": 1796960646,
-      "sunset": 1797004978,
-      "dayLengthSeconds": 44332
+      "sunrise": 1797047071,
+      "sunset": 1797091406,
+      "dayLengthSeconds": 44335
     },
     "CL": {
-      "temp": 17.87,
-      "description": "broken clouds",
+      "temp": 15.49,
+      "description": "light rain",
       "timezone": -10800,
-      "sunrise": 1796981183,
-      "sunset": 1797032744,
-      "dayLengthSeconds": 51561
+      "sunrise": 1797067594,
+      "sunset": 1797119186,
+      "dayLengthSeconds": 51592
     },
     "KM": {
-      "temp": 28.16,
-      "description": "few clouds",
+      "temp": 29.16,
+      "description": "light rain",
       "timezone": 10800,
-      "sunrise": 1796956585,
-      "sunset": 1797002648,
-      "dayLengthSeconds": 46063
+      "sunrise": 1797043007,
+      "sunset": 1797089080,
+      "dayLengthSeconds": 46073
     },
     "CD": {
-      "temp": 23.26,
+      "temp": 22.26,
       "description": "overcast clouds",
       "timezone": 3600,
-      "sunrise": 1796964062,
-      "sunset": 1797008603,
-      "dayLengthSeconds": 44541
+      "sunrise": 1797050487,
+      "sunset": 1797095032,
+      "dayLengthSeconds": 44545
     },
     "CG": {
-      "temp": 24.02,
-      "description": "thunderstorm",
+      "temp": 23.02,
+      "description": "few clouds",
       "timezone": 3600,
-      "sunrise": 1796964086,
-      "sunset": 1797008590,
-      "dayLengthSeconds": 44504
+      "sunrise": 1797050511,
+      "sunset": 1797095019,
+      "dayLengthSeconds": 44508
     },
     "TL": {
-      "temp": 29.69,
-      "description": "moderate rain",
+      "temp": 29.81,
+      "description": "light rain",
       "timezone": 32400,
-      "sunrise": 1796937157,
-      "sunset": 1796982550,
-      "dayLengthSeconds": 45393
+      "sunrise": 1797023580,
+      "sunset": 1797068981,
+      "dayLengthSeconds": 45401
     },
     "SZ": {
-      "temp": 19.12,
-      "description": "overcast clouds",
+      "temp": 22.73,
+      "description": "clear sky",
       "timezone": 7200,
-      "sunrise": 1796957770,
-      "sunset": 1797007274,
-      "dayLengthSeconds": 49504
+      "sunrise": 1797044185,
+      "sunset": 1797093713,
+      "dayLengthSeconds": 49528
     },
     "FJ": {
       "temp": 26.71,
       "description": "light rain",
       "timezone": 43200,
-      "sunrise": 1796923414,
-      "sunset": 1796970902,
-      "dayLengthSeconds": 47488
+      "sunrise": 1797009833,
+      "sunset": 1797057337,
+      "dayLengthSeconds": 47504
     },
     "ID": {
-      "temp": 35.29,
+      "temp": 34.42,
       "description": "scattered clouds",
       "timezone": 25200,
-      "sunrise": 1796941894,
-      "sunset": 1796986799,
-      "dayLengthSeconds": 44905
+      "sunrise": 1797028318,
+      "sunset": 1797073228,
+      "dayLengthSeconds": 44910
     },
     "KE": {
-      "temp": 18.48,
-      "description": "broken clouds",
+      "temp": 18.55,
+      "description": "overcast clouds",
       "timezone": 10800,
-      "sunrise": 1796959209,
-      "sunset": 1797003105,
-      "dayLengthSeconds": 43896
+      "sunrise": 1797045637,
+      "sunset": 1797089534,
+      "dayLengthSeconds": 43897
     },
     "LS": {
-      "temp": 21.1,
-      "description": "few clouds",
+      "temp": 21.51,
+      "description": "overcast clouds",
       "timezone": 7200,
-      "sunrise": 1796958236,
-      "sunset": 1797008562,
-      "dayLengthSeconds": 50326
+      "sunrise": 1797044650,
+      "sunset": 1797095002,
+      "dayLengthSeconds": 50352
     },
     "MG": {
-      "temp": 21.08,
-      "description": "few clouds",
+      "temp": 20.08,
+      "description": "broken clouds",
       "timezone": 10800,
-      "sunrise": 1796954759,
-      "sunset": 1797002424,
-      "dayLengthSeconds": 47665
+      "sunrise": 1797041178,
+      "sunset": 1797088859,
+      "dayLengthSeconds": 47681
     },
     "MW": {
-      "temp": 20.14,
+      "temp": 22.14,
       "description": "few clouds",
       "timezone": 7200,
-      "sunrise": 1796958612,
-      "sunset": 1797005166,
-      "dayLengthSeconds": 46554
+      "sunrise": 1797045033,
+      "sunset": 1797091599,
+      "dayLengthSeconds": 46566
     },
     "MU": {
       "temp": 29.68,
-      "description": "clear sky",
+      "description": "few clouds",
       "timezone": 14400,
-      "sunrise": 1796952210,
-      "sunset": 1797000176,
-      "dayLengthSeconds": 47966
+      "sunrise": 1797038628,
+      "sunset": 1797086611,
+      "dayLengthSeconds": 47983
     },
     "MZ": {
-      "temp": 22.06,
-      "description": "few clouds",
-      "timezone": 7200,
-      "sunrise": 1796957470,
-      "sunset": 1797006885,
-      "dayLengthSeconds": 49415
-    },
-    "NA": {
-      "temp": 19.3,
+      "temp": 24.06,
       "description": "clear sky",
       "timezone": 7200,
-      "sunrise": 1796961626,
-      "sunset": 1797010175,
-      "dayLengthSeconds": 48549
+      "sunrise": 1797043885,
+      "sunset": 1797093323,
+      "dayLengthSeconds": 49438
+    },
+    "NA": {
+      "temp": 20.82,
+      "description": "overcast clouds",
+      "timezone": 7200,
+      "sunrise": 1797048043,
+      "sunset": 1797096612,
+      "dayLengthSeconds": 48569
     },
     "NZ": {
-      "temp": 16.88,
-      "description": "broken clouds",
+      "temp": 23.81,
+      "description": "few clouds",
       "timezone": 46800,
-      "sunrise": 1796920888,
-      "sunset": 1796975188,
-      "dayLengthSeconds": 54300
+      "sunrise": 1797007292,
+      "sunset": 1797061638,
+      "dayLengthSeconds": 54346
     },
     "PG": {
-      "temp": 29.97,
-      "description": "overcast clouds",
+      "temp": 29.8,
+      "description": "light rain",
       "timezone": 36000,
-      "sunrise": 1796931873,
-      "sunset": 1796977453,
-      "dayLengthSeconds": 45580
+      "sunrise": 1797018296,
+      "sunset": 1797063884,
+      "dayLengthSeconds": 45588
     },
     "PY": {
       "temp": 21.98,
-      "description": "broken clouds",
+      "description": "light rain",
       "timezone": -10800,
-      "sunrise": 1796979201,
-      "sunset": 1797028438,
-      "dayLengthSeconds": 49237
+      "sunrise": 1797065617,
+      "sunset": 1797114876,
+      "dayLengthSeconds": 49259
     },
     "PE": {
-      "temp": 25.72,
-      "description": "broken clouds",
+      "temp": 25.57,
+      "description": "clear sky",
       "timezone": -18000,
-      "sunrise": 1796899002,
-      "sunset": 1796945131,
-      "dayLengthSeconds": 46129
+      "sunrise": 1796985423,
+      "sunset": 1797031564,
+      "dayLengthSeconds": 46141
     },
     "RW": {
-      "temp": 16.03,
-      "description": "mist",
+      "temp": 17.14,
+      "description": "broken clouds",
       "timezone": 7200,
-      "sunrise": 1796960766,
-      "sunset": 1797004795,
-      "dayLengthSeconds": 44029
+      "sunrise": 1797047192,
+      "sunset": 1797091223,
+      "dayLengthSeconds": 44031
     },
     "WS": {
-      "temp": 29.7,
+      "temp": 25.26,
       "description": "light rain",
       "timezone": 46800,
-      "sunrise": 1797007962,
-      "sunset": 1797054499,
-      "dayLengthSeconds": 46537
+      "sunrise": 1797094384,
+      "sunset": 1797140931,
+      "dayLengthSeconds": 46547
     },
     "SC": {
-      "temp": 27.94,
-      "description": "light intensity shower rain",
+      "temp": 28.94,
+      "description": "light rain",
       "timezone": 14400,
-      "sunrise": 1796954396,
-      "sunset": 1796998973,
-      "dayLengthSeconds": 44577
+      "sunrise": 1797040821,
+      "sunset": 1797085402,
+      "dayLengthSeconds": 44581
     },
     "SB": {
-      "temp": 28.9,
-      "description": "light rain",
+      "temp": 28.5,
+      "description": "moderate rain",
       "timezone": 39600,
-      "sunrise": 1796928810,
-      "sunset": 1796974385,
-      "dayLengthSeconds": 45575
+      "sunrise": 1797015232,
+      "sunset": 1797060817,
+      "dayLengthSeconds": 45585
     },
     "ZA": {
-      "temp": 18.63,
-      "description": "scattered clouds",
-      "timezone": 7200,
-      "sunrise": 1796958541,
-      "sunset": 1797007899,
-      "dayLengthSeconds": 49358
-    },
-    "TZ": {
-      "temp": 22.69,
-      "description": "broken clouds",
-      "timezone": 10800,
-      "sunrise": 1796958966,
-      "sunset": 1797003862,
-      "dayLengthSeconds": 44896
-    },
-    "TO": {
-      "temp": 29.18,
-      "description": "few clouds",
-      "timezone": 46800,
-      "sunrise": 1797007953,
-      "sunset": 1797056166,
-      "dayLengthSeconds": 48213
-    },
-    "TV": {
-      "temp": 30.01,
-      "description": "light rain",
-      "timezone": 43200,
-      "sunrise": 1796924285,
-      "sunset": 1796969669,
-      "dayLengthSeconds": 45384
-    },
-    "UY": {
-      "temp": 19.76,
-      "description": "light rain",
-      "timezone": -10800,
-      "sunrise": 1796977469,
-      "sunset": 1797029493,
-      "dayLengthSeconds": 52024
-    },
-    "VU": {
-      "temp": 28.9,
-      "description": "scattered clouds",
-      "timezone": 39600,
-      "sunrise": 1796925889,
-      "sunset": 1796973284,
-      "dayLengthSeconds": 47395
-    },
-    "ZM": {
-      "temp": 20.81,
+      "temp": 21.86,
       "description": "overcast clouds",
       "timezone": 7200,
-      "sunrise": 1796959763,
-      "sunset": 1797006633,
-      "dayLengthSeconds": 46870
+      "sunrise": 1797044957,
+      "sunset": 1797094337,
+      "dayLengthSeconds": 49380
+    },
+    "TZ": {
+      "temp": 23.12,
+      "description": "overcast clouds",
+      "timezone": 10800,
+      "sunrise": 1797045391,
+      "sunset": 1797090292,
+      "dayLengthSeconds": 44901
+    },
+    "TO": {
+      "temp": 27.18,
+      "description": "broken clouds",
+      "timezone": 46800,
+      "sunrise": 1797094372,
+      "sunset": 1797142601,
+      "dayLengthSeconds": 48229
+    },
+    "TV": {
+      "temp": 31.01,
+      "description": "light rain",
+      "timezone": 43200,
+      "sunrise": 1797010708,
+      "sunset": 1797056100,
+      "dayLengthSeconds": 45392
+    },
+    "UY": {
+      "temp": 19.2,
+      "description": "clear sky",
+      "timezone": -10800,
+      "sunrise": 1797063880,
+      "sunset": 1797115936,
+      "dayLengthSeconds": 52056
+    },
+    "VU": {
+      "temp": 29.9,
+      "description": "broken clouds",
+      "timezone": 39600,
+      "sunrise": 1797012308,
+      "sunset": 1797059718,
+      "dayLengthSeconds": 47410
+    },
+    "ZM": {
+      "temp": 20.26,
+      "description": "clear sky",
+      "timezone": 7200,
+      "sunrise": 1797046183,
+      "sunset": 1797093066,
+      "dayLengthSeconds": 46883
     },
     "ZW": {
-      "temp": 17.67,
+      "temp": 18.78,
       "description": "scattered clouds",
       "timezone": 7200,
-      "sunrise": 1796958836,
-      "sunset": 1797006258,
-      "dayLengthSeconds": 47422
+      "sunrise": 1797045255,
+      "sunset": 1797092692,
+      "dayLengthSeconds": 47437
     }
   }
 }
