@@ -1,24 +1,24 @@
 {
- "generatedAt": 1797687821,
+ "generatedAt": 1797731064,
  "byKey": {
   "AP-1": {
    "town": {
-    "temp": 18.3,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 14.3,
+    "code": 45,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 13.7,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 10.4,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 24.6,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 20.6,
+    "code": 45,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:24",
    "sunset": "17:26",
@@ -26,22 +26,22 @@
   },
   "AP-2": {
    "town": {
-    "temp": 23,
-    "code": 2,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 18.1,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 18.6,
+    "temp": 13.7,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 22.9,
-    "code": 2,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 16.8,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:20",
    "sunset": "17:22",
@@ -49,137 +49,137 @@
   },
   "AP-3": {
    "town": {
-    "temp": 22.2,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 19.9,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 20.4,
+    "temp": 17.3,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 23.8,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 19.1,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:21",
-   "sunset": "17:24",
+   "sunrise": "06:22",
+   "sunset": "17:25",
    "dayLengthSeconds": 39780
   },
   "AP-4": {
    "town": {
-    "temp": 24.2,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 21,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 20.5,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 16.6,
+    "code": 45,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 24.2,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 21.1,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:21",
-   "sunset": "17:25",
+   "sunrise": "06:22",
+   "sunset": "17:26",
    "dayLengthSeconds": 39840
   },
   "AP-5": {
    "town": {
-    "temp": 23.5,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 20.4,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 20.4,
-    "code": 2,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 17.3,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 24.2,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 20.8,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:22",
+   "sunrise": "06:23",
    "sunset": "17:27",
-   "dayLengthSeconds": 39900
+   "dayLengthSeconds": 39840
   },
   "AP-6": {
    "town": {
-    "temp": 25.2,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 23,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 19.5,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 16.6,
+    "code": 45,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 24.7,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 22.4,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:24",
-   "sunset": "17:31",
-   "dayLengthSeconds": 40020
+   "sunset": "17:32",
+   "dayLengthSeconds": 40080
   },
   "AP-7": {
    "town": {
-    "temp": 23.7,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 21.8,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 24,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 21.9,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 24.3,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 23.2,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:24",
+   "sunrise": "06:25",
    "sunset": "17:33",
-   "dayLengthSeconds": 40140
+   "dayLengthSeconds": 40080
   },
   "AP-8": {
    "town": {
-    "temp": 25,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 21.9,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 24.9,
-    "code": 2,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 20.3,
+    "code": 45,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 24.8,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 22.1,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:26",
    "sunset": "17:33",
@@ -187,114 +187,114 @@
   },
   "AP-9": {
    "town": {
-    "temp": 23.9,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 21.7,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 26.2,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 21.6,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 24.2,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 21.8,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:25",
-   "sunset": "17:34",
+   "sunrise": "06:26",
+   "sunset": "17:35",
    "dayLengthSeconds": 40140
   },
   "AP-10": {
    "town": {
-    "temp": 25.6,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 21.9,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 20.8,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 17,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 25,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 22.1,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:28",
-   "sunset": "17:36",
+   "sunrise": "06:29",
+   "sunset": "17:37",
    "dayLengthSeconds": 40080
   },
   "AP-11": {
    "town": {
-    "temp": 25.1,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 22.4,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 25.9,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 21.2,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 25.5,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 22.9,
+    "code": 45,
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:27",
-   "sunset": "17:37",
+   "sunrise": "06:28",
+   "sunset": "17:38",
    "dayLengthSeconds": 40200
   },
   "AP-12": {
    "town": {
-    "temp": 26.9,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 22.3,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 24,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 19,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 27.3,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 22.4,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:29",
-   "sunset": "17:38",
+   "sunrise": "06:30",
+   "sunset": "17:39",
    "dayLengthSeconds": 40140
   },
   "AP-13": {
    "town": {
-    "temp": 26.1,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 22.2,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 26.5,
-    "code": 2,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 22.1,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 25.5,
-    "code": 2,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 21.6,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:30",
    "sunset": "17:40",
@@ -302,229 +302,229 @@
   },
   "AP-14": {
    "town": {
-    "temp": 26,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 22.1,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 24.4,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 19.9,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 25.2,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 22.3,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:31",
-   "sunset": "17:41",
+   "sunrise": "06:32",
+   "sunset": "17:42",
    "dayLengthSeconds": 40200
   },
   "AP-15": {
    "town": {
-    "temp": 25.5,
-    "code": 2,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 21.8,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 24.8,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 22.3,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 25.9,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 22.2,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:29",
-   "sunset": "17:40",
+   "sunrise": "06:30",
+   "sunset": "17:41",
    "dayLengthSeconds": 40260
   },
   "AP-16": {
    "town": {
-    "temp": 25.8,
-    "code": 2,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 23.2,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 21,
-    "code": 2,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 16.7,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 25.6,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 23.6,
+    "code": 51,
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:30",
+   "sunrise": "06:31",
    "sunset": "17:43",
-   "dayLengthSeconds": 40380
+   "dayLengthSeconds": 40320
   },
   "AP-17": {
    "town": {
-    "temp": 28.4,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 22,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 22.5,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 18.3,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 27.9,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 21.6,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:36",
+   "sunrise": "06:37",
    "sunset": "17:49",
-   "dayLengthSeconds": 40380
+   "dayLengthSeconds": 40320
   },
   "AP-18": {
    "town": {
-    "temp": 28.2,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 21.8,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 26.1,
-    "code": 2,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 20.7,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 28.4,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 21.7,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:39",
-   "sunset": "17:50",
-   "dayLengthSeconds": 40260
+   "sunset": "17:51",
+   "dayLengthSeconds": 40320
   },
   "AP-19": {
    "town": {
-    "temp": 27.6,
+    "temp": 21.8,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 24.8,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 19.5,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 28.9,
-    "code": 2,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 22.9,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:38",
+   "sunrise": "06:39",
    "sunset": "17:54",
-   "dayLengthSeconds": 40560
+   "dayLengthSeconds": 40500
   },
   "AP-20": {
    "town": {
-    "temp": 25.3,
+    "temp": 19.7,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 23.7,
-    "code": 2,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 18.2,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 28.1,
+    "temp": 22,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:37",
+   "sunrise": "06:38",
    "sunset": "17:56",
-   "dayLengthSeconds": 40740
+   "dayLengthSeconds": 40680
   },
   "AP-21": {
    "town": {
-    "temp": 28,
-    "code": 2,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 22.2,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 23.2,
+    "temp": 18,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 25.8,
-    "code": 2,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 23.4,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:33",
-   "sunset": "17:49",
+   "sunrise": "06:34",
+   "sunset": "17:50",
    "dayLengthSeconds": 40560
   },
   "AP-22": {
    "town": {
-    "temp": 25.2,
+    "temp": 22,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 23.7,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 19.9,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 25.3,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 23.4,
+    "code": 51,
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:28",
+   "sunrise": "06:29",
    "sunset": "17:45",
-   "dayLengthSeconds": 40620
+   "dayLengthSeconds": 40560
   },
   "AP-23": {
    "town": {
-    "temp": 25.1,
+    "temp": 20.9,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 19.2,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 17.8,
+    "code": 2,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 25.5,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 22.9,
+    "code": 51,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:29",
    "sunset": "17:49",
@@ -532,22 +532,22 @@
   },
   "AP-24": {
    "town": {
-    "temp": 26.4,
+    "temp": 21.5,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 19.7,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 16.2,
+    "code": 2,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 25.8,
+    "temp": 21.7,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:31",
    "sunset": "17:49",
@@ -555,45 +555,45 @@
   },
   "AP-25": {
    "town": {
-    "temp": 24.4,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 19.5,
+    "code": 1,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 20,
+    "temp": 16,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 25,
+    "temp": 21.5,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:30",
-   "sunset": "17:51",
-   "dayLengthSeconds": 40860
+   "sunset": "17:52",
+   "dayLengthSeconds": 40920
   },
   "KA-1": {
    "town": {
-    "temp": 26.3,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 19.8,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 24.2,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 18.6,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 27.5,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 20.9,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:54",
    "sunset": "18:03",
@@ -601,68 +601,68 @@
   },
   "KA-2": {
    "town": {
-    "temp": 25.1,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 19.7,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 23.5,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 18.5,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 26.8,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 21.1,
+    "code": 2,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:53",
-   "sunset": "18:04",
-   "dayLengthSeconds": 40260
+   "sunset": "18:05",
+   "dayLengthSeconds": 40320
   },
   "KA-3": {
    "town": {
-    "temp": 26.9,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 21.3,
+    "code": 1,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 26.2,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 20.7,
+    "code": 2,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 26.6,
+    "temp": 21.3,
     "code": 2,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:48",
+   "sunrise": "06:49",
    "sunset": "17:59",
-   "dayLengthSeconds": 40260
+   "dayLengthSeconds": 40200
   },
   "KA-4": {
    "town": {
-    "temp": 26.7,
+    "temp": 19.9,
     "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 26,
+    "temp": 19.7,
     "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 28,
+    "temp": 21.1,
     "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:50",
    "sunset": "17:58",
@@ -670,252 +670,252 @@
   },
   "KA-5": {
    "town": {
-    "temp": 27.1,
+    "temp": 19.8,
     "code": 2,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 25.3,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 19,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 28.1,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 21.5,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:46",
-   "sunset": "17:52",
+   "sunrise": "06:47",
+   "sunset": "17:53",
    "dayLengthSeconds": 39960
   },
   "KA-6": {
    "town": {
-    "temp": 28.4,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 20.9,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 26.1,
+    "temp": 20.9,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 28.9,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 21.4,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:42",
-   "sunset": "17:52",
+   "sunrise": "06:43",
+   "sunset": "17:53",
    "dayLengthSeconds": 40200
   },
   "KA-7": {
    "town": {
-    "temp": 24.2,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 17.3,
+    "code": 1,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 24.7,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 17.2,
+    "code": 0,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 27.9,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 19.8,
+    "code": 2,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:45",
-   "sunset": "17:48",
-   "dayLengthSeconds": 39780
+   "sunset": "17:49",
+   "dayLengthSeconds": 39840
   },
   "KA-8": {
    "town": {
-    "temp": 27.7,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 21.6,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 25.2,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 20.1,
+    "code": 2,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 28.5,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 21.9,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:45",
+   "sunrise": "06:46",
    "sunset": "17:59",
-   "dayLengthSeconds": 40440
+   "dayLengthSeconds": 40380
   },
   "KA-9": {
    "town": {
-    "temp": 27.5,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 21.1,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 23,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 17.6,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 29,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 22.2,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:42",
-   "sunset": "17:56",
+   "sunrise": "06:43",
+   "sunset": "17:57",
    "dayLengthSeconds": 40440
   },
   "KA-10": {
    "town": {
-    "temp": 26.8,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 21.3,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 25.9,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 20.4,
+    "code": 2,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 27.3,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 21.8,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:47",
-   "sunset": "18:02",
+   "sunrise": "06:48",
+   "sunset": "18:03",
    "dayLengthSeconds": 40500
   },
   "KA-11": {
    "town": {
-    "temp": 25.8,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 19.8,
+    "code": 2,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 25.7,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 19.8,
+    "code": 2,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 26.9,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 21.7,
+    "code": 2,
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:50",
+   "sunrise": "06:51",
    "sunset": "18:03",
-   "dayLengthSeconds": 40380
+   "dayLengthSeconds": 40320
   },
   "KA-12": {
    "town": {
-    "temp": 27.6,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 21.3,
+    "code": 2,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 25.1,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 19,
+    "code": 2,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 27.1,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 23.8,
+    "code": 2,
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:50",
+   "sunrise": "06:51",
    "sunset": "18:06",
-   "dayLengthSeconds": 40560
+   "dayLengthSeconds": 40500
   },
   "KA-13": {
    "town": {
-    "temp": 26.6,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 20.9,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 23.5,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 17.7,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 27,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 21.3,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:45",
-   "sunset": "18:01",
-   "dayLengthSeconds": 40560
+   "sunset": "18:02",
+   "dayLengthSeconds": 40620
   },
   "KA-14": {
    "town": {
-    "temp": 27.1,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 20.1,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 20.9,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 17.2,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 26.6,
-    "code": 2,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 23.6,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:45",
-   "sunset": "18:03",
-   "dayLengthSeconds": 40680
+   "sunset": "18:04",
+   "dayLengthSeconds": 40740
   },
   "KA-15": {
    "town": {
-    "temp": 23.1,
-    "code": 2,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 19.2,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 18.1,
-    "code": 2,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 13.9,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 26.9,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 23.3,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:46",
    "sunset": "18:06",
@@ -923,114 +923,114 @@
   },
   "KA-16": {
    "town": {
-    "temp": 23.5,
+    "temp": 17,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 22,
+    "temp": 16.9,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 24.4,
-    "code": 2,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 18.6,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:41",
-   "sunset": "18:03",
+   "sunrise": "06:42",
+   "sunset": "18:04",
    "dayLengthSeconds": 40920
   },
   "KA-17": {
    "town": {
-    "temp": 26.8,
+    "temp": 22.7,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 18.3,
+    "temp": 14.7,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 28.6,
+    "temp": 24.9,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:44",
+   "sunrise": "06:45",
    "sunset": "18:07",
-   "dayLengthSeconds": 40980
+   "dayLengthSeconds": 40920
   },
   "KA-18": {
    "town": {
-    "temp": 24,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 18.3,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 23.8,
-    "code": 2,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 17.5,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 26.1,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 20.8,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:42",
+   "sunrise": "06:43",
    "sunset": "18:00",
-   "dayLengthSeconds": 40680
+   "dayLengthSeconds": 40620
   },
   "KA-19": {
    "town": {
-    "temp": 23.5,
+    "temp": 18.2,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 22.8,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 17,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 25.4,
+    "temp": 19.4,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:38",
-   "sunset": "17:58",
-   "dayLengthSeconds": 40800
+   "sunset": "17:59",
+   "dayLengthSeconds": 40860
   },
   "KA-20": {
    "town": {
-    "temp": 25.3,
+    "temp": 18.4,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 21.9,
+    "temp": 15.9,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 25.5,
+    "temp": 19.6,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:37",
    "sunset": "18:01",
@@ -1038,45 +1038,45 @@
   },
   "KA-21": {
    "town": {
-    "temp": 25.7,
+    "temp": 18.4,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 18.3,
+    "temp": 13.4,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 26.9,
+    "temp": 22.2,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:38",
-   "sunset": "18:02",
-   "dayLengthSeconds": 41040
+   "sunset": "18:03",
+   "dayLengthSeconds": 41100
   },
   "KA-22": {
    "town": {
-    "temp": 23.3,
+    "temp": 17.5,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 16.6,
+    "temp": 13.6,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 24,
+    "temp": 19.7,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:36",
    "sunset": "18:02",
@@ -1084,91 +1084,91 @@
   },
   "KA-23": {
    "town": {
-    "temp": 23.7,
+    "temp": 17,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 21,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 16.3,
+    "code": 45,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 24,
+    "temp": 18.5,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
+   },
+   "sunrise": "06:36",
+   "sunset": "17:59",
+   "dayLengthSeconds": 40980
+  },
+  "KA-24": {
+   "town": {
+    "temp": 17.9,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
+   },
+   "high": {
+    "temp": 17.5,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
+   },
+   "low": {
+    "temp": 17.5,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:36",
    "sunset": "17:58",
    "dayLengthSeconds": 40920
   },
-  "KA-24": {
-   "town": {
-    "temp": 24.2,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
-   },
-   "high": {
-    "temp": 23.8,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
-   },
-   "low": {
-    "temp": 23.4,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
-   },
-   "sunrise": "06:35",
-   "sunset": "17:57",
-   "dayLengthSeconds": 40920
-  },
   "KA-25": {
    "town": {
-    "temp": 24.1,
+    "temp": 17.8,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 24,
+    "temp": 17.7,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 22.1,
-    "code": 2,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 16.4,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:35",
-   "sunset": "17:57",
+   "sunrise": "06:36",
+   "sunset": "17:58",
    "dayLengthSeconds": 40920
   },
   "KA-26": {
    "town": {
-    "temp": 23,
-    "code": 2,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 16.7,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 23.3,
+    "temp": 17.1,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 24.8,
+    "temp": 18.5,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:35",
    "sunset": "17:57",
@@ -1176,91 +1176,91 @@
   },
   "KA-27": {
    "town": {
-    "temp": 22.2,
+    "temp": 16.5,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 21.8,
+    "temp": 16.1,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 24.4,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 18.9,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:36",
-   "sunset": "17:56",
-   "dayLengthSeconds": 40800
+   "sunset": "17:57",
+   "dayLengthSeconds": 40860
   },
   "KA-28": {
    "town": {
-    "temp": 21.8,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 16.5,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 20.2,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 15,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 22.3,
+    "temp": 17.7,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:33",
+   "sunrise": "06:34",
    "sunset": "17:55",
-   "dayLengthSeconds": 40920
+   "dayLengthSeconds": 40860
   },
   "KL-1": {
    "town": {
-    "temp": 27.6,
+    "temp": 24.7,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 23.1,
+    "temp": 19.7,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 28.3,
+    "temp": 23.7,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:45",
-   "sunset": "18:08",
-   "dayLengthSeconds": 40980
+   "sunset": "18:09",
+   "dayLengthSeconds": 41040
   },
   "KL-2": {
    "town": {
-    "temp": 28.5,
+    "temp": 24.2,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 20.3,
+    "temp": 15.3,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 27.9,
+    "temp": 24.3,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:42",
    "sunset": "18:08",
@@ -1268,137 +1268,137 @@
   },
   "KL-3": {
    "town": {
-    "temp": 26.9,
+    "temp": 22.2,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 19.5,
+    "temp": 14.9,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 26.8,
+    "temp": 22.4,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:41",
-   "sunset": "18:07",
-   "dayLengthSeconds": 41160
+   "sunset": "18:08",
+   "dayLengthSeconds": 41220
   },
   "KL-4": {
    "town": {
-    "temp": 21.8,
+    "temp": 16.6,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 16.9,
+    "temp": 12.7,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 26.3,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 23.7,
+    "code": 2,
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:39",
+   "sunrise": "06:40",
    "sunset": "18:06",
-   "dayLengthSeconds": 41220
+   "dayLengthSeconds": 41160
   },
   "KL-5": {
    "town": {
-    "temp": 28,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 22.5,
+    "code": 45,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 20.4,
+    "temp": 15,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 28.6,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 23.2,
+    "code": 2,
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:39",
-   "sunset": "18:07",
+   "sunrise": "06:40",
+   "sunset": "18:08",
    "dayLengthSeconds": 41280
   },
   "KL-6": {
    "town": {
-    "temp": 28.5,
+    "temp": 24.3,
     "code": 2,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 28,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 22.5,
+    "code": 2,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 26.8,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
-   },
-   "sunrise": "06:38",
-   "sunset": "18:06",
-   "dayLengthSeconds": 41280
-  },
-  "KL-7": {
-   "town": {
-    "temp": 28.5,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
-   },
-   "high": {
-    "temp": 26.6,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
-   },
-   "low": {
-    "temp": 30.1,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 22.4,
+    "code": 2,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:38",
    "sunset": "18:07",
    "dayLengthSeconds": 41340
   },
-  "KL-8": {
+  "KL-7": {
    "town": {
-    "temp": 27.9,
+    "temp": 24.3,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 14.9,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 22.6,
+    "code": 2,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 29.7,
+    "temp": 25.6,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
+   },
+   "sunrise": "06:38",
+   "sunset": "18:08",
+   "dayLengthSeconds": 41400
+  },
+  "KL-8": {
+   "town": {
+    "temp": 23.9,
+    "code": 2,
+    "isDay": true,
+    "readingAt": 1797730200
+   },
+   "high": {
+    "temp": 11.2,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
+   },
+   "low": {
+    "temp": 25.7,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:35",
    "sunset": "18:05",
@@ -1406,183 +1406,183 @@
   },
   "KL-9": {
    "town": {
-    "temp": 28.6,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 24.7,
+    "code": 1,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 19.6,
+    "temp": 16.5,
     "code": 2,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 29.9,
+    "temp": 25.8,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:35",
+   "sunrise": "06:36",
    "sunset": "18:06",
-   "dayLengthSeconds": 41460
+   "dayLengthSeconds": 41400
   },
   "KL-10": {
    "town": {
-    "temp": 29.9,
+    "temp": 25.8,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 22.7,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 19.4,
+    "code": 2,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 30,
+    "temp": 25.8,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
+   },
+   "sunrise": "06:37",
+   "sunset": "18:08",
+   "dayLengthSeconds": 41460
+  },
+  "KL-11": {
+   "town": {
+    "temp": 22.2,
+    "code": 1,
+    "isDay": true,
+    "readingAt": 1797730200
+   },
+   "high": {
+    "temp": 15.7,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
+   },
+   "low": {
+    "temp": 23.1,
+    "code": 2,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:36",
    "sunset": "18:07",
    "dayLengthSeconds": 41460
   },
-  "KL-11": {
-   "town": {
-    "temp": 27.5,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
-   },
-   "high": {
-    "temp": 17.3,
-    "code": 2,
-    "isDay": false,
-    "readingAt": 1797687000
-   },
-   "low": {
-    "temp": 27.1,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
-   },
-   "sunrise": "06:35",
-   "sunset": "18:07",
-   "dayLengthSeconds": 41520
-  },
   "KL-12": {
    "town": {
-    "temp": 29.3,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 24.2,
+    "code": 2,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 28,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 22.5,
+    "code": 2,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 26.8,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 23.5,
+    "code": 2,
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:35",
+   "sunrise": "06:36",
    "sunset": "18:08",
-   "dayLengthSeconds": 41580
+   "dayLengthSeconds": 41520
   },
   "KL-13": {
    "town": {
-    "temp": 24.1,
+    "temp": 20.9,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 9.5,
+    "temp": 8.6,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 27.7,
+    "temp": 21.4,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:32",
+   "sunrise": "06:33",
    "sunset": "18:06",
-   "dayLengthSeconds": 41640
+   "dayLengthSeconds": 41580
   },
   "KL-14": {
    "town": {
-    "temp": 26.4,
+    "temp": 22.8,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 21.9,
+    "temp": 19.8,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 26.5,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
-   },
-   "sunrise": "06:33",
-   "sunset": "18:07",
-   "dayLengthSeconds": 41640
-  },
-  "KL-15": {
-   "town": {
-    "temp": 27.3,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
-   },
-   "high": {
-    "temp": 27.5,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
-   },
-   "low": {
-    "temp": 27.6,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 22.8,
+    "code": 45,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:34",
    "sunset": "18:08",
    "dayLengthSeconds": 41640
   },
-  "KL-16": {
+  "KL-15": {
    "town": {
-    "temp": 27.1,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 23.2,
+    "code": 2,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 26.4,
+    "temp": 23,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 25.8,
+    "temp": 23.2,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
+   },
+   "sunrise": "06:34",
+   "sunset": "18:09",
+   "dayLengthSeconds": 41700
+  },
+  "KL-16": {
+   "town": {
+    "temp": 22.5,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
+   },
+   "high": {
+    "temp": 22.6,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
+   },
+   "low": {
+    "temp": 22.2,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:33",
    "sunset": "18:08",
@@ -1590,22 +1590,22 @@
   },
   "KL-17": {
    "town": {
-    "temp": 27.2,
+    "temp": 21.8,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 13.5,
+    "temp": 12,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 25.6,
+    "temp": 22,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:32",
    "sunset": "18:07",
@@ -1613,45 +1613,45 @@
   },
   "KL-18": {
    "town": {
-    "temp": 28.4,
+    "temp": 24.7,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 18.2,
+    "temp": 16.4,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 28.2,
+    "temp": 24.5,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:32",
-   "sunset": "18:08",
-   "dayLengthSeconds": 41760
+   "sunset": "18:09",
+   "dayLengthSeconds": 41820
   },
   "KL-19": {
    "town": {
-    "temp": 27.1,
+    "temp": 23.4,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 16.9,
+    "temp": 15.7,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 28.1,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 24.6,
+    "code": 2,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:31",
    "sunset": "18:08",
@@ -1659,22 +1659,22 @@
   },
   "KL-20": {
    "town": {
-    "temp": 28.2,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 23.9,
+    "code": 2,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 17.4,
+    "temp": 16.5,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 27.6,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 23.2,
+    "code": 2,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:30",
    "sunset": "18:08",
@@ -1682,68 +1682,68 @@
   },
   "TN-1": {
    "town": {
-    "temp": 24.5,
-    "code": 2,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 22.5,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 23.5,
+    "temp": 20.7,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 25.9,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 24.4,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:26",
+   "sunrise": "06:27",
    "sunset": "17:48",
-   "dayLengthSeconds": 40920
+   "dayLengthSeconds": 40860
   },
   "TN-2": {
    "town": {
-    "temp": 25.9,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 23.4,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 25.9,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 23.3,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 26.6,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 24.2,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:25",
-   "sunset": "17:46",
-   "dayLengthSeconds": 40860
+   "sunset": "17:47",
+   "dayLengthSeconds": 40920
   },
   "TN-3": {
    "town": {
-    "temp": 26.4,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 23.6,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 26.1,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 23.3,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 26.1,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 24,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:25",
    "sunset": "17:47",
@@ -1751,45 +1751,45 @@
   },
   "TN-4": {
    "town": {
-    "temp": 26.8,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 24.6,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 26,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 22.9,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 26.6,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 24.2,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:25",
-   "sunset": "17:46",
-   "dayLengthSeconds": 40860
+   "sunset": "17:47",
+   "dayLengthSeconds": 40920
   },
   "TN-5": {
    "town": {
-    "temp": 24.8,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 22.6,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 25,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 22.2,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 26.7,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 23.4,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:26",
    "sunset": "17:48",
@@ -1797,137 +1797,137 @@
   },
   "TN-6": {
    "town": {
-    "temp": 25.1,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
-   },
-   "high": {
-    "temp": 25.1,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
-   },
-   "low": {
-    "temp": 25.4,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
-   },
-   "sunrise": "06:26",
-   "sunset": "17:49",
-   "dayLengthSeconds": 40980
-  },
-  "TN-7": {
-   "town": {
-    "temp": 24.9,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
-   },
-   "high": {
-    "temp": 23.4,
+    "temp": 22.1,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
+   },
+   "high": {
+    "temp": 21.8,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 25,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 22.8,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:27",
    "sunset": "17:49",
    "dayLengthSeconds": 40920
   },
-  "TN-8": {
+  "TN-7": {
    "town": {
-    "temp": 25.4,
+    "temp": 22,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 20.8,
+    "temp": 18.7,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 25.4,
+    "temp": 22.3,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
+   },
+   "sunrise": "06:28",
+   "sunset": "17:49",
+   "dayLengthSeconds": 40860
+  },
+  "TN-8": {
+   "town": {
+    "temp": 20.1,
+    "code": 2,
+    "isDay": true,
+    "readingAt": 1797730200
+   },
+   "high": {
+    "temp": 15.4,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
+   },
+   "low": {
+    "temp": 20.2,
+    "code": 2,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:29",
-   "sunset": "17:51",
-   "dayLengthSeconds": 40920
+   "sunset": "17:52",
+   "dayLengthSeconds": 40980
   },
   "TN-9": {
    "town": {
-    "temp": 24.2,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 18.8,
+    "code": 2,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 18.4,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 14.5,
+    "code": 45,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 24.3,
+    "temp": 18.9,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:32",
-   "sunset": "17:55",
-   "dayLengthSeconds": 40980
+   "sunset": "17:56",
+   "dayLengthSeconds": 41040
   },
   "TN-10": {
    "town": {
-    "temp": 24.7,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 18.8,
+    "code": 45,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 18.6,
+    "temp": 14.9,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 26.5,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 22.1,
+    "code": 2,
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:31",
-   "sunset": "17:56",
+   "sunrise": "06:32",
+   "sunset": "17:57",
    "dayLengthSeconds": 41100
   },
   "TN-11": {
    "town": {
-    "temp": 25.8,
+    "temp": 21.8,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 19.2,
+    "temp": 15.5,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 25.7,
+    "temp": 22,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:28",
    "sunset": "17:53",
@@ -1935,22 +1935,22 @@
   },
   "TN-12": {
    "town": {
-    "temp": 25.3,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 21.5,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 22.8,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 19.7,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 25,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 23,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:28",
    "sunset": "17:51",
@@ -1958,91 +1958,91 @@
   },
   "TN-13": {
    "town": {
-    "temp": 24.7,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 22.8,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 25.2,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 22,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 25.7,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 23.1,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:26",
-   "sunset": "17:51",
-   "dayLengthSeconds": 41100
+   "sunset": "17:52",
+   "dayLengthSeconds": 41160
   },
   "TN-14": {
    "town": {
-    "temp": 25.6,
+    "temp": 22.3,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
+   },
+   "high": {
+    "temp": 13.9,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
+   },
+   "low": {
+    "temp": 22.6,
+    "code": 2,
+    "isDay": true,
+    "readingAt": 1797730200
+   },
+   "sunrise": "06:28",
+   "sunset": "17:54",
+   "dayLengthSeconds": 41160
+  },
+  "TN-15": {
+   "town": {
+    "temp": 20.2,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
     "temp": 17,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 25.2,
+    "temp": 22.3,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
-   },
-   "sunrise": "06:27",
-   "sunset": "17:54",
-   "dayLengthSeconds": 41220
-  },
-  "TN-15": {
-   "town": {
-    "temp": 25.9,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
-   },
-   "high": {
-    "temp": 21.9,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
-   },
-   "low": {
-    "temp": 27.3,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:31",
-   "sunset": "17:57",
-   "dayLengthSeconds": 41160
+   "sunset": "17:58",
+   "dayLengthSeconds": 41220
   },
   "TN-16": {
    "town": {
-    "temp": 27.2,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 21.2,
+    "code": 2,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 18.1,
+    "temp": 15.9,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 27.2,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 22.3,
+    "code": 2,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:30",
    "sunset": "17:58",
@@ -2050,22 +2050,22 @@
   },
   "TN-17": {
    "town": {
-    "temp": 26.6,
+    "temp": 22.5,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 26,
+    "temp": 22,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 27.2,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 22.4,
+    "code": 2,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:32",
    "sunset": "18:00",
@@ -2073,137 +2073,137 @@
   },
   "TN-18": {
    "town": {
-    "temp": 26.6,
+    "temp": 22,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 17,
+    "temp": 14,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 27.8,
+    "temp": 22.1,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:33",
-   "sunset": "18:01",
-   "dayLengthSeconds": 41280
+   "sunset": "18:02",
+   "dayLengthSeconds": 41340
   },
   "TN-19": {
    "town": {
-    "temp": 13.3,
+    "temp": 12.2,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 10.9,
-    "code": 2,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 9,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 25.2,
+    "temp": 21,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:36",
+   "sunrise": "06:37",
    "sunset": "18:04",
-   "dayLengthSeconds": 41280
+   "dayLengthSeconds": 41220
   },
   "TN-20": {
    "town": {
-    "temp": 25.6,
+    "temp": 21.8,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 20.2,
-    "code": 2,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 17.2,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 26.2,
+    "temp": 21.8,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:34",
-   "sunset": "18:03",
+   "sunrise": "06:35",
+   "sunset": "18:04",
    "dayLengthSeconds": 41340
   },
   "TN-21": {
    "town": {
-    "temp": 26.8,
+    "temp": 22.9,
     "code": 2,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
     "temp": 13.9,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 26.9,
-    "code": 2,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 23.5,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:33",
+   "sunrise": "06:34",
    "sunset": "18:04",
-   "dayLengthSeconds": 41460
+   "dayLengthSeconds": 41400
   },
   "TN-22": {
    "town": {
-    "temp": 25.9,
+    "temp": 21.5,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 9.7,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 9.5,
+    "code": 45,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 25.4,
+    "temp": 21.2,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:29",
-   "sunset": "18:00",
-   "dayLengthSeconds": 41460
+   "sunset": "18:01",
+   "dayLengthSeconds": 41520
   },
   "TN-23": {
    "town": {
-    "temp": 27.8,
+    "temp": 22.3,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 22.6,
+    "temp": 18.9,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 25.5,
+    "temp": 23,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:30",
    "sunset": "17:59",
@@ -2211,22 +2211,22 @@
   },
   "TN-24": {
    "town": {
-    "temp": 25.7,
+    "temp": 23,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 26.2,
+    "temp": 22.3,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 24.7,
-    "code": 2,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 22.9,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:27",
    "sunset": "17:57",
@@ -2234,229 +2234,229 @@
   },
   "TN-25": {
    "town": {
-    "temp": 25.2,
+    "temp": 23,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 20.5,
+    "temp": 17.7,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 25.5,
+    "temp": 23.1,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:27",
-   "sunset": "17:55",
-   "dayLengthSeconds": 41280
+   "sunset": "17:56",
+   "dayLengthSeconds": 41340
   },
   "TN-26": {
    "town": {
-    "temp": 26,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 23.3,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 25.3,
+    "temp": 21.9,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 26.1,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 23.1,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:24",
+   "sunrise": "06:25",
    "sunset": "17:51",
-   "dayLengthSeconds": 41220
+   "dayLengthSeconds": 41160
   },
   "TN-27": {
    "town": {
-    "temp": 26.2,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 23.4,
+    "code": 51,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 25,
+    "temp": 22.9,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 26.3,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
-   },
-   "sunrise": "06:24",
-   "sunset": "17:51",
-   "dayLengthSeconds": 41220
-  },
-  "TN-28": {
-   "town": {
-    "temp": 24.9,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
-   },
-   "high": {
-    "temp": 24.6,
-    "code": 2,
-    "isDay": false,
-    "readingAt": 1797687000
-   },
-   "low": {
-    "temp": 26.2,
-    "code": 2,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 23.4,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:24",
    "sunset": "17:52",
    "dayLengthSeconds": 41280
   },
-  "TN-29": {
+  "TN-28": {
    "town": {
-    "temp": 26.6,
+    "temp": 22.9,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 24.7,
+    "temp": 23,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 25.1,
-    "code": 2,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 23.5,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:22",
-   "sunset": "17:52",
+   "sunrise": "06:24",
+   "sunset": "17:53",
+   "dayLengthSeconds": 41340
+  },
+  "TN-29": {
+   "town": {
+    "temp": 23.9,
+    "code": 51,
+    "isDay": true,
+    "readingAt": 1797730200
+   },
+   "high": {
+    "temp": 22.9,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
+   },
+   "low": {
+    "temp": 23.4,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
+   },
+   "sunrise": "06:23",
+   "sunset": "17:53",
    "dayLengthSeconds": 41400
   },
   "TN-30": {
    "town": {
-    "temp": 24.9,
+    "temp": 22.8,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 25.1,
+    "temp": 22.7,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 25.4,
-    "code": 2,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 23.5,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:25",
+   "sunrise": "06:26",
    "sunset": "17:55",
-   "dayLengthSeconds": 41400
+   "dayLengthSeconds": 41340
   },
   "TN-31": {
    "town": {
-    "temp": 26,
+    "temp": 22.9,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 25.1,
+    "temp": 22,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 26,
+    "temp": 23.5,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:26",
-   "sunset": "17:59",
-   "dayLengthSeconds": 41580
+   "sunset": "18:00",
+   "dayLengthSeconds": 41640
   },
   "TN-32": {
    "town": {
-    "temp": 26.1,
+    "temp": 22.5,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 24.8,
+    "temp": 21,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 26.6,
+    "temp": 22.9,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:27",
+   "sunrise": "06:28",
    "sunset": "18:01",
-   "dayLengthSeconds": 41640
+   "dayLengthSeconds": 41580
   },
   "TN-33": {
    "town": {
-    "temp": 25.5,
+    "temp": 22,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 13.8,
+    "temp": 12,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 26.1,
+    "temp": 21.1,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:30",
+   "sunrise": "06:31",
    "sunset": "18:03",
-   "dayLengthSeconds": 41580
+   "dayLengthSeconds": 41520
   },
   "TN-34": {
    "town": {
-    "temp": 26.7,
+    "temp": 22.1,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 25.3,
+    "temp": 21.4,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 26.7,
+    "temp": 22.5,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:28",
    "sunset": "18:02",
@@ -2464,22 +2464,22 @@
   },
   "TN-35": {
    "town": {
-    "temp": 26.6,
+    "temp": 23.4,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 26.5,
+    "temp": 22.5,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 26.8,
+    "temp": 23.6,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:24",
    "sunset": "17:59",
@@ -2487,183 +2487,183 @@
   },
   "TN-36": {
    "town": {
-    "temp": 28.3,
+    "temp": 23.2,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 26.1,
+    "temp": 22.2,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 28.3,
+    "temp": 23.3,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:25",
-   "sunset": "18:02",
+   "sunrise": "06:26",
+   "sunset": "18:03",
    "dayLengthSeconds": 41820
   },
   "TN-37": {
    "town": {
-    "temp": 25.3,
+    "temp": 21.6,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
-   },
-   "high": {
-    "temp": 16.7,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
-   },
-   "low": {
-    "temp": 26.3,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
-   },
-   "sunrise": "06:29",
-   "sunset": "18:05",
-   "dayLengthSeconds": 41760
-  },
-  "TN-38": {
-   "town": {
-    "temp": 25.4,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
     "temp": 15.1,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 27.3,
+    "temp": 23.2,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:27",
-   "sunset": "18:04",
-   "dayLengthSeconds": 41820
+   "sunrise": "06:30",
+   "sunset": "18:06",
+   "dayLengthSeconds": 41760
   },
-  "TN-39": {
+  "TN-38": {
    "town": {
-    "temp": 27.9,
+    "temp": 22.8,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
     "temp": 13.8,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 28,
+    "temp": 24.8,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
+   },
+   "sunrise": "06:28",
+   "sunset": "18:05",
+   "dayLengthSeconds": 41820
+  },
+  "TN-39": {
+   "town": {
+    "temp": 25,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
+   },
+   "high": {
+    "temp": 12.7,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
+   },
+   "low": {
+    "temp": 25.1,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:27",
-   "sunset": "18:06",
-   "dayLengthSeconds": 41940
+   "sunset": "18:07",
+   "dayLengthSeconds": 42000
   },
   "TG-1": {
    "town": {
-    "temp": 21.7,
+    "temp": 14.8,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 19.7,
-    "code": 2,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 15.9,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 24.8,
+    "temp": 15.9,
     "code": 2,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:44",
+   "sunrise": "06:45",
    "sunset": "17:41",
-   "dayLengthSeconds": 39420
+   "dayLengthSeconds": 39360
   },
   "TG-2": {
    "town": {
-    "temp": 25.6,
-    "code": 2,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 18.2,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 20,
-    "code": 2,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 15.2,
+    "code": 1,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 24.8,
-    "code": 2,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 16.7,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:38",
-   "sunset": "17:39",
+   "sunrise": "06:39",
+   "sunset": "17:40",
    "dayLengthSeconds": 39660
   },
   "TG-3": {
    "town": {
-    "temp": 24.2,
-    "code": 2,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 17.8,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 23.1,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 16.5,
+    "code": 2,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 23.4,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 16.5,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:39",
-   "sunset": "17:41",
+   "sunrise": "06:40",
+   "sunset": "17:42",
    "dayLengthSeconds": 39720
   },
   "TG-4": {
    "town": {
-    "temp": 25.6,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 17.5,
+    "code": 2,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 23.8,
+    "temp": 16.7,
     "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 24.3,
+    "temp": 14.5,
     "code": 2,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:44",
    "sunset": "17:45",
@@ -2671,68 +2671,68 @@
   },
   "TG-5": {
    "town": {
-    "temp": 24.5,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 17.1,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 23.8,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 16.4,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 25.7,
+    "temp": 17,
     "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:44",
-   "sunset": "17:48",
-   "dayLengthSeconds": 39840
+   "sunset": "17:49",
+   "dayLengthSeconds": 39900
   },
   "TG-6": {
    "town": {
-    "temp": 23.9,
-    "code": 2,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 16.4,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 22.7,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 16.7,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 22.9,
-    "code": 2,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 16.8,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:42",
-   "sunset": "17:45",
-   "dayLengthSeconds": 39780
+   "sunset": "17:46",
+   "dayLengthSeconds": 39840
   },
   "TG-7": {
    "town": {
-    "temp": 25.3,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 18.2,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 22.3,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 16.1,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 24.2,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 18,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:40",
    "sunset": "17:45",
@@ -2740,45 +2740,45 @@
   },
   "TG-8": {
    "town": {
-    "temp": 26.4,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 19.3,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 25.6,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 18.3,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 25.8,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 19,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:40",
-   "sunset": "17:45",
-   "dayLengthSeconds": 39900
+   "sunset": "17:46",
+   "dayLengthSeconds": 39960
   },
   "TG-9": {
    "town": {
-    "temp": 25.9,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 19.6,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 25.6,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 19.3,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 25.8,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 19,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:40",
    "sunset": "17:46",
@@ -2786,45 +2786,45 @@
   },
   "TG-10": {
    "town": {
-    "temp": 24.2,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 16.7,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 22.7,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 17.3,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 27.6,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 19.7,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:41",
+   "sunrise": "06:42",
    "sunset": "17:47",
-   "dayLengthSeconds": 39960
+   "dayLengthSeconds": 39900
   },
   "TG-11": {
    "town": {
-    "temp": 26.1,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 19.5,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 24.2,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 17.2,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 27.9,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 21.3,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:41",
    "sunset": "17:49",
@@ -2832,22 +2832,22 @@
   },
   "TG-12": {
    "town": {
-    "temp": 25.4,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 18.8,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 21,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 16.7,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 26.2,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 21.3,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:39",
    "sunset": "17:48",
@@ -2855,68 +2855,68 @@
   },
   "TG-13": {
    "town": {
-    "temp": 25,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 19.5,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 25.2,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 18.5,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 26.2,
-    "code": 2,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 20.4,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:36",
+   "sunrise": "06:37",
    "sunset": "17:43",
-   "dayLengthSeconds": 40020
+   "dayLengthSeconds": 39960
   },
   "TG-14": {
    "town": {
-    "temp": 23.7,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 18.5,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 22.2,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 17.4,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 25.2,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 18.6,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:38",
+   "sunrise": "06:39",
    "sunset": "17:44",
-   "dayLengthSeconds": 39960
+   "dayLengthSeconds": 39900
   },
   "TG-15": {
    "town": {
-    "temp": 25,
-    "code": 1,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 17.5,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 22.7,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 17.5,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 23.8,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 17,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:37",
    "sunset": "17:40",
@@ -2924,95 +2924,95 @@
   },
   "TG-16": {
    "town": {
-    "temp": 25.4,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 18.3,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 19.2,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 16.4,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 25.2,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 19.1,
+    "code": 45,
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:34",
+   "sunrise": "06:35",
    "sunset": "17:39",
-   "dayLengthSeconds": 39900
+   "dayLengthSeconds": 39840
   },
   "TG-17": {
    "town": {
-    "temp": 25.6,
-    "code": 2,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 18.8,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 22.4,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 17.4,
+    "code": 45,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 25.3,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 20.1,
+    "code": 45,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:33",
-   "sunset": "17:39",
-   "dayLengthSeconds": 39960
+   "sunset": "17:40",
+   "dayLengthSeconds": 40020
   },
   "PY-1": {
    "town": {
-    "temp": 26.4,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 23.8,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 24.7,
-    "code": 0,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 22.7,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 26.6,
-    "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 23.7,
+    "code": 53,
+    "isDay": true,
+    "readingAt": 1797730200
    },
-   "sunrise": "06:24",
-   "sunset": "17:50",
+   "sunrise": "06:25",
+   "sunset": "17:51",
    "dayLengthSeconds": 41160
   },
   "LD-1": {
    "town": {
-    "temp": 29,
+    "temp": 28.6,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "high": {
-    "temp": 28.9,
-    "code": 2,
-    "isDay": false,
-    "readingAt": 1797687000
+    "temp": 28.4,
+    "code": 3,
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "low": {
-    "temp": 29.1,
+    "temp": 28.6,
     "code": 3,
-    "isDay": false,
-    "readingAt": 1797687000
+    "isDay": true,
+    "readingAt": 1797730200
    },
    "sunrise": "06:51",
-   "sunset": "18:21",
-   "dayLengthSeconds": 41400
+   "sunset": "18:22",
+   "dayLengthSeconds": 41460
   }
  }
 }
