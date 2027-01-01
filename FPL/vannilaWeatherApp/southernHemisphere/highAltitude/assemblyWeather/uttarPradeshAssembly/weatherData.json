@@ -1,0 +1,3632 @@
+{
+  "generatedAt": 1798827630,
+  "byNo": {
+    "1": {
+      "temp": 11.51,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798767936,
+      "sunset": 1798804780,
+      "dayLengthSeconds": 36844,
+      "readingAt": 1798827157
+    },
+    "2": {
+      "temp": 11.34,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798767977,
+      "sunset": 1798804889,
+      "dayLengthSeconds": 36912,
+      "readingAt": 1798827159
+    },
+    "3": {
+      "temp": 11.45,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798767923,
+      "sunset": 1798804851,
+      "dayLengthSeconds": 36928,
+      "readingAt": 1798827160
+    },
+    "4": {
+      "temp": 11.49,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798767925,
+      "sunset": 1798804825,
+      "dayLengthSeconds": 36900,
+      "readingAt": 1798827161
+    },
+    "5": {
+      "temp": 11.69,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798767857,
+      "sunset": 1798804831,
+      "dayLengthSeconds": 36974,
+      "readingAt": 1798827162
+    },
+    "6": {
+      "temp": 11.33,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798767926,
+      "sunset": 1798804870,
+      "dayLengthSeconds": 36944,
+      "readingAt": 1798827163
+    },
+    "7": {
+      "temp": 11.07,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798767968,
+      "sunset": 1798804918,
+      "dayLengthSeconds": 36950,
+      "readingAt": 1798827165
+    },
+    "8": {
+      "temp": 11.15,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798767930,
+      "sunset": 1798804985,
+      "dayLengthSeconds": 37055,
+      "readingAt": 1798827166
+    },
+    "9": {
+      "temp": 11.18,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798767904,
+      "sunset": 1798804908,
+      "dayLengthSeconds": 37004,
+      "readingAt": 1798827167
+    },
+    "10": {
+      "temp": 11.13,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798767912,
+      "sunset": 1798804953,
+      "dayLengthSeconds": 37041,
+      "readingAt": 1798827168
+    },
+    "11": {
+      "temp": 11.4,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798767851,
+      "sunset": 1798804937,
+      "dayLengthSeconds": 37086,
+      "readingAt": 1798827169
+    },
+    "12": {
+      "temp": 11.47,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798767856,
+      "sunset": 1798804871,
+      "dayLengthSeconds": 37015,
+      "readingAt": 1798827170
+    },
+    "13": {
+      "temp": 11.71,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798767779,
+      "sunset": 1798804821,
+      "dayLengthSeconds": 37042,
+      "readingAt": 1798827172
+    },
+    "14": {
+      "temp": 11.61,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798767822,
+      "sunset": 1798804857,
+      "dayLengthSeconds": 37035,
+      "readingAt": 1798827173
+    },
+    "15": {
+      "temp": 11.53,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798767787,
+      "sunset": 1798804874,
+      "dayLengthSeconds": 37087,
+      "readingAt": 1798827174
+    },
+    "16": {
+      "temp": 11.8,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798767737,
+      "sunset": 1798804820,
+      "dayLengthSeconds": 37083,
+      "readingAt": 1798827175
+    },
+    "17": {
+      "temp": 12.54,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798767686,
+      "sunset": 1798804682,
+      "dayLengthSeconds": 36996,
+      "readingAt": 1798827176
+    },
+    "18": {
+      "temp": 11.99,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798767641,
+      "sunset": 1798804683,
+      "dayLengthSeconds": 37042,
+      "readingAt": 1798827177
+    },
+    "19": {
+      "temp": 12.32,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798767631,
+      "sunset": 1798804653,
+      "dayLengthSeconds": 37022,
+      "readingAt": 1798827178
+    },
+    "20": {
+      "temp": 12.01,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798767605,
+      "sunset": 1798804684,
+      "dayLengthSeconds": 37079,
+      "readingAt": 1798827180
+    },
+    "21": {
+      "temp": 12.01,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798767639,
+      "sunset": 1798804711,
+      "dayLengthSeconds": 37072,
+      "readingAt": 1798827181
+    },
+    "22": {
+      "temp": 12.12,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798767704,
+      "sunset": 1798804764,
+      "dayLengthSeconds": 37060,
+      "readingAt": 1798827182
+    },
+    "23": {
+      "temp": 12.06,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798767635,
+      "sunset": 1798804758,
+      "dayLengthSeconds": 37123,
+      "readingAt": 1798827183
+    },
+    "24": {
+      "temp": 12.15,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798767610,
+      "sunset": 1798804731,
+      "dayLengthSeconds": 37121,
+      "readingAt": 1798827184
+    },
+    "25": {
+      "temp": 12.18,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798767518,
+      "sunset": 1798804677,
+      "dayLengthSeconds": 37159,
+      "readingAt": 1798827185
+    },
+    "26": {
+      "temp": 11.9,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798767505,
+      "sunset": 1798804615,
+      "dayLengthSeconds": 37110,
+      "readingAt": 1798827187
+    },
+    "27": {
+      "temp": 12.27,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798767492,
+      "sunset": 1798804661,
+      "dayLengthSeconds": 37169,
+      "readingAt": 1798827188
+    },
+    "28": {
+      "temp": 12.25,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798767482,
+      "sunset": 1798804686,
+      "dayLengthSeconds": 37204,
+      "readingAt": 1798827189
+    },
+    "29": {
+      "temp": 12.25,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798767457,
+      "sunset": 1798804701,
+      "dayLengthSeconds": 37244,
+      "readingAt": 1798827190
+    },
+    "30": {
+      "temp": 12.25,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767443,
+      "sunset": 1798804706,
+      "dayLengthSeconds": 37263,
+      "readingAt": 1798827191
+    },
+    "31": {
+      "temp": 12.25,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767429,
+      "sunset": 1798804734,
+      "dayLengthSeconds": 37305,
+      "readingAt": 1798827192
+    },
+    "32": {
+      "temp": 12.09,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798767516,
+      "sunset": 1798804758,
+      "dayLengthSeconds": 37242,
+      "readingAt": 1798827194
+    },
+    "33": {
+      "temp": 12.07,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767497,
+      "sunset": 1798804771,
+      "dayLengthSeconds": 37274,
+      "readingAt": 1798827195
+    },
+    "34": {
+      "temp": 12.14,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798767436,
+      "sunset": 1798804590,
+      "dayLengthSeconds": 37154,
+      "readingAt": 1798827196
+    },
+    "35": {
+      "temp": 12.3,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798767391,
+      "sunset": 1798804610,
+      "dayLengthSeconds": 37219,
+      "readingAt": 1798827197
+    },
+    "36": {
+      "temp": 12.13,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798767367,
+      "sunset": 1798804558,
+      "dayLengthSeconds": 37191,
+      "readingAt": 1798827198
+    },
+    "37": {
+      "temp": 12.33,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798767419,
+      "sunset": 1798804634,
+      "dayLengthSeconds": 37215,
+      "readingAt": 1798827199
+    },
+    "38": {
+      "temp": 12.44,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767353,
+      "sunset": 1798804618,
+      "dayLengthSeconds": 37265,
+      "readingAt": 1798827201
+    },
+    "39": {
+      "temp": 12.03,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798767622,
+      "sunset": 1798804791,
+      "dayLengthSeconds": 37169,
+      "readingAt": 1798827202
+    },
+    "40": {
+      "temp": 12.03,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798767583,
+      "sunset": 1798804749,
+      "dayLengthSeconds": 37166,
+      "readingAt": 1798827203
+    },
+    "41": {
+      "temp": 12.05,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798767561,
+      "sunset": 1798804748,
+      "dayLengthSeconds": 37187,
+      "readingAt": 1798827204
+    },
+    "42": {
+      "temp": 12.16,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798767581,
+      "sunset": 1798804817,
+      "dayLengthSeconds": 37236,
+      "readingAt": 1798827205
+    },
+    "43": {
+      "temp": 11.52,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767810,
+      "sunset": 1798804939,
+      "dayLengthSeconds": 37129,
+      "readingAt": 1798827206
+    },
+    "44": {
+      "temp": 11.77,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798767799,
+      "sunset": 1798804921,
+      "dayLengthSeconds": 37122,
+      "readingAt": 1798827208
+    },
+    "45": {
+      "temp": 11.97,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798767704,
+      "sunset": 1798804819,
+      "dayLengthSeconds": 37115,
+      "readingAt": 1798827209
+    },
+    "46": {
+      "temp": 12.06,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798767682,
+      "sunset": 1798804880,
+      "dayLengthSeconds": 37198,
+      "readingAt": 1798827210
+    },
+    "47": {
+      "temp": 12.21,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767753,
+      "sunset": 1798804919,
+      "dayLengthSeconds": 37166,
+      "readingAt": 1798827211
+    },
+    "48": {
+      "temp": 12.21,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767755,
+      "sunset": 1798804922,
+      "dayLengthSeconds": 37167,
+      "readingAt": 1798827212
+    },
+    "49": {
+      "temp": 11.53,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767761,
+      "sunset": 1798804948,
+      "dayLengthSeconds": 37187,
+      "readingAt": 1798827213
+    },
+    "50": {
+      "temp": 11.29,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798767912,
+      "sunset": 1798805014,
+      "dayLengthSeconds": 37102,
+      "readingAt": 1798827215
+    },
+    "51": {
+      "temp": 11.24,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798767842,
+      "sunset": 1798804959,
+      "dayLengthSeconds": 37117,
+      "readingAt": 1798827216
+    },
+    "52": {
+      "temp": 11.7,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767866,
+      "sunset": 1798805041,
+      "dayLengthSeconds": 37175,
+      "readingAt": 1798827217
+    },
+    "53": {
+      "temp": 12.12,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798767825,
+      "sunset": 1798805053,
+      "dayLengthSeconds": 37228,
+      "readingAt": 1798827218
+    },
+    "54": {
+      "temp": 11.47,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798767776,
+      "sunset": 1798804997,
+      "dayLengthSeconds": 37221,
+      "readingAt": 1798827220
+    },
+    "55": {
+      "temp": 12.14,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798767793,
+      "sunset": 1798805043,
+      "dayLengthSeconds": 37250,
+      "readingAt": 1798827221
+    },
+    "56": {
+      "temp": 11.83,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798767781,
+      "sunset": 1798805030,
+      "dayLengthSeconds": 37249,
+      "readingAt": 1798827222
+    },
+    "57": {
+      "temp": 11.35,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798767766,
+      "sunset": 1798804974,
+      "dayLengthSeconds": 37208,
+      "readingAt": 1798827224
+    },
+    "58": {
+      "temp": 11.48,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767721,
+      "sunset": 1798804978,
+      "dayLengthSeconds": 37257,
+      "readingAt": 1798827225
+    },
+    "59": {
+      "temp": 11.41,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798767703,
+      "sunset": 1798804937,
+      "dayLengthSeconds": 37234,
+      "readingAt": 1798827226
+    },
+    "60": {
+      "temp": 12.09,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798767635,
+      "sunset": 1798804850,
+      "dayLengthSeconds": 37215,
+      "readingAt": 1798827227
+    },
+    "61": {
+      "temp": 12.18,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767768,
+      "sunset": 1798805053,
+      "dayLengthSeconds": 37285,
+      "readingAt": 1798827228
+    },
+    "62": {
+      "temp": 11.72,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767733,
+      "sunset": 1798805015,
+      "dayLengthSeconds": 37282,
+      "readingAt": 1798827230
+    },
+    "63": {
+      "temp": 11.91,
+      "description": "broken clouds",
+      "timezone": 19800,
+      "sunrise": 1798767678,
+      "sunset": 1798805071,
+      "dayLengthSeconds": 37393,
+      "readingAt": 1798827231
+    },
+    "64": {
+      "temp": 11.74,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767685,
+      "sunset": 1798804993,
+      "dayLengthSeconds": 37308,
+      "readingAt": 1798827232
+    },
+    "65": {
+      "temp": 11.77,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767643,
+      "sunset": 1798804962,
+      "dayLengthSeconds": 37319,
+      "readingAt": 1798827233
+    },
+    "66": {
+      "temp": 11.94,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767610,
+      "sunset": 1798804886,
+      "dayLengthSeconds": 37276,
+      "readingAt": 1798827234
+    },
+    "67": {
+      "temp": 12.24,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767537,
+      "sunset": 1798804866,
+      "dayLengthSeconds": 37329,
+      "readingAt": 1798827236
+    },
+    "68": {
+      "temp": 12.23,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767518,
+      "sunset": 1798804887,
+      "dayLengthSeconds": 37369,
+      "readingAt": 1798827237
+    },
+    "69": {
+      "temp": 12.12,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767568,
+      "sunset": 1798804934,
+      "dayLengthSeconds": 37366,
+      "readingAt": 1798827238
+    },
+    "70": {
+      "temp": 11.96,
+      "description": "broken clouds",
+      "timezone": 19800,
+      "sunrise": 1798767622,
+      "sunset": 1798804982,
+      "dayLengthSeconds": 37360,
+      "readingAt": 1798827239
+    },
+    "71": {
+      "temp": 11.76,
+      "description": "broken clouds",
+      "timezone": 19800,
+      "sunrise": 1798767587,
+      "sunset": 1798805027,
+      "dayLengthSeconds": 37440,
+      "readingAt": 1798827240
+    },
+    "72": {
+      "temp": 11.98,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767551,
+      "sunset": 1798804955,
+      "dayLengthSeconds": 37404,
+      "readingAt": 1798827242
+    },
+    "73": {
+      "temp": 11.97,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767489,
+      "sunset": 1798804909,
+      "dayLengthSeconds": 37420,
+      "readingAt": 1798827243
+    },
+    "74": {
+      "temp": 11.91,
+      "description": "broken clouds",
+      "timezone": 19800,
+      "sunrise": 1798767446,
+      "sunset": 1798804893,
+      "dayLengthSeconds": 37447,
+      "readingAt": 1798827244
+    },
+    "75": {
+      "temp": 11.81,
+      "description": "broken clouds",
+      "timezone": 19800,
+      "sunrise": 1798767514,
+      "sunset": 1798804972,
+      "dayLengthSeconds": 37458,
+      "readingAt": 1798827245
+    },
+    "76": {
+      "temp": 11.79,
+      "description": "broken clouds",
+      "timezone": 19800,
+      "sunrise": 1798767520,
+      "sunset": 1798804977,
+      "dayLengthSeconds": 37457,
+      "readingAt": 1798827246
+    },
+    "77": {
+      "temp": 11.53,
+      "description": "overcast clouds",
+      "timezone": 19800,
+      "sunrise": 1798767529,
+      "sunset": 1798805032,
+      "dayLengthSeconds": 37503,
+      "readingAt": 1798827247
+    },
+    "78": {
+      "temp": 11.28,
+      "description": "broken clouds",
+      "timezone": 19800,
+      "sunrise": 1798767488,
+      "sunset": 1798805020,
+      "dayLengthSeconds": 37532,
+      "readingAt": 1798827249
+    },
+    "79": {
+      "temp": 11.22,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767471,
+      "sunset": 1798805045,
+      "dayLengthSeconds": 37574,
+      "readingAt": 1798827250
+    },
+    "80": {
+      "temp": 11.74,
+      "description": "broken clouds",
+      "timezone": 19800,
+      "sunrise": 1798767417,
+      "sunset": 1798804923,
+      "dayLengthSeconds": 37506,
+      "readingAt": 1798827251
+    },
+    "81": {
+      "temp": 11.62,
+      "description": "broken clouds",
+      "timezone": 19800,
+      "sunrise": 1798767636,
+      "sunset": 1798805137,
+      "dayLengthSeconds": 37501,
+      "readingAt": 1798827252
+    },
+    "82": {
+      "temp": 11.62,
+      "description": "broken clouds",
+      "timezone": 19800,
+      "sunrise": 1798767574,
+      "sunset": 1798805097,
+      "dayLengthSeconds": 37523,
+      "readingAt": 1798827253
+    },
+    "83": {
+      "temp": 11.87,
+      "description": "broken clouds",
+      "timezone": 19800,
+      "sunrise": 1798767614,
+      "sunset": 1798805173,
+      "dayLengthSeconds": 37559,
+      "readingAt": 1798827255
+    },
+    "84": {
+      "temp": 11.41,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767558,
+      "sunset": 1798805122,
+      "dayLengthSeconds": 37564,
+      "readingAt": 1798827256
+    },
+    "85": {
+      "temp": 11.19,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767518,
+      "sunset": 1798805100,
+      "dayLengthSeconds": 37582,
+      "readingAt": 1798827257
+    },
+    "86": {
+      "temp": 9.03,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767405,
+      "sunset": 1798805032,
+      "dayLengthSeconds": 37627,
+      "readingAt": 1798827258
+    },
+    "87": {
+      "temp": 9.01,
+      "description": "mist",
+      "timezone": 19800,
+      "sunrise": 1798767445,
+      "sunset": 1798805092,
+      "dayLengthSeconds": 37647,
+      "readingAt": 1798827259
+    },
+    "88": {
+      "temp": 8.97,
+      "description": "mist",
+      "timezone": 19800,
+      "sunrise": 1798767441,
+      "sunset": 1798805082,
+      "dayLengthSeconds": 37641,
+      "readingAt": 1798827261
+    },
+    "89": {
+      "temp": 8.97,
+      "description": "mist",
+      "timezone": 19800,
+      "sunrise": 1798767441,
+      "sunset": 1798805082,
+      "dayLengthSeconds": 37641,
+      "readingAt": 1798827261
+    },
+    "90": {
+      "temp": 8.97,
+      "description": "mist",
+      "timezone": 19800,
+      "sunrise": 1798767441,
+      "sunset": 1798805082,
+      "dayLengthSeconds": 37641,
+      "readingAt": 1798827261
+    },
+    "91": {
+      "temp": 11.2,
+      "description": "broken clouds",
+      "timezone": 19800,
+      "sunrise": 1798767516,
+      "sunset": 1798805180,
+      "dayLengthSeconds": 37664,
+      "readingAt": 1798827264
+    },
+    "92": {
+      "temp": 9.06,
+      "description": "broken clouds",
+      "timezone": 19800,
+      "sunrise": 1798767458,
+      "sunset": 1798805163,
+      "dayLengthSeconds": 37705,
+      "readingAt": 1798827265
+    },
+    "93": {
+      "temp": 9.12,
+      "description": "broken clouds",
+      "timezone": 19800,
+      "sunrise": 1798767390,
+      "sunset": 1798805052,
+      "dayLengthSeconds": 37662,
+      "readingAt": 1798827267
+    },
+    "94": {
+      "temp": 11.91,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767262,
+      "sunset": 1798804984,
+      "dayLengthSeconds": 37722,
+      "readingAt": 1798827268
+    },
+    "95": {
+      "temp": 9.05,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767393,
+      "sunset": 1798805026,
+      "dayLengthSeconds": 37633,
+      "readingAt": 1798827269
+    },
+    "96": {
+      "temp": 11.84,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767292,
+      "sunset": 1798804915,
+      "dayLengthSeconds": 37623,
+      "readingAt": 1798827270
+    },
+    "97": {
+      "temp": 11.38,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767348,
+      "sunset": 1798804995,
+      "dayLengthSeconds": 37647,
+      "readingAt": 1798827271
+    },
+    "98": {
+      "temp": 11.79,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767291,
+      "sunset": 1798804953,
+      "dayLengthSeconds": 37662,
+      "readingAt": 1798827273
+    },
+    "99": {
+      "temp": 11.91,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767265,
+      "sunset": 1798804938,
+      "dayLengthSeconds": 37673,
+      "readingAt": 1798827274
+    },
+    "100": {
+      "temp": 11.96,
+      "description": "broken clouds",
+      "timezone": 19800,
+      "sunrise": 1798767373,
+      "sunset": 1798804850,
+      "dayLengthSeconds": 37477,
+      "readingAt": 1798827275
+    },
+    "101": {
+      "temp": 12.07,
+      "description": "broken clouds",
+      "timezone": 19800,
+      "sunrise": 1798767336,
+      "sunset": 1798804837,
+      "dayLengthSeconds": 37501,
+      "readingAt": 1798827276
+    },
+    "102": {
+      "temp": 12.24,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767271,
+      "sunset": 1798804773,
+      "dayLengthSeconds": 37502,
+      "readingAt": 1798827277
+    },
+    "103": {
+      "temp": 12.16,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767204,
+      "sunset": 1798804762,
+      "dayLengthSeconds": 37558,
+      "readingAt": 1798827279
+    },
+    "104": {
+      "temp": 11.94,
+      "description": "broken clouds",
+      "timezone": 19800,
+      "sunrise": 1798767343,
+      "sunset": 1798804868,
+      "dayLengthSeconds": 37525,
+      "readingAt": 1798827280
+    },
+    "105": {
+      "temp": 11.88,
+      "description": "broken clouds",
+      "timezone": 19800,
+      "sunrise": 1798767383,
+      "sunset": 1798804876,
+      "dayLengthSeconds": 37493,
+      "readingAt": 1798827281
+    },
+    "106": {
+      "temp": 11.36,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767408,
+      "sunset": 1798804971,
+      "dayLengthSeconds": 37563,
+      "readingAt": 1798827282
+    },
+    "107": {
+      "temp": 12.18,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767207,
+      "sunset": 1798804836,
+      "dayLengthSeconds": 37629,
+      "readingAt": 1798827283
+    },
+    "108": {
+      "temp": 12.29,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767171,
+      "sunset": 1798804794,
+      "dayLengthSeconds": 37623,
+      "readingAt": 1798827284
+    },
+    "109": {
+      "temp": 12.36,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767120,
+      "sunset": 1798804803,
+      "dayLengthSeconds": 37683,
+      "readingAt": 1798827286
+    },
+    "110": {
+      "temp": 12.13,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767196,
+      "sunset": 1798804885,
+      "dayLengthSeconds": 37689,
+      "readingAt": 1798827287
+    },
+    "111": {
+      "temp": 12.27,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767482,
+      "sunset": 1798804844,
+      "dayLengthSeconds": 37362,
+      "readingAt": 1798827288
+    },
+    "112": {
+      "temp": 12.38,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767372,
+      "sunset": 1798804714,
+      "dayLengthSeconds": 37342,
+      "readingAt": 1798827289
+    },
+    "113": {
+      "temp": 12.31,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767381,
+      "sunset": 1798804791,
+      "dayLengthSeconds": 37410,
+      "readingAt": 1798827290
+    },
+    "114": {
+      "temp": 12.37,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767349,
+      "sunset": 1798804742,
+      "dayLengthSeconds": 37393,
+      "readingAt": 1798827291
+    },
+    "115": {
+      "temp": 12.43,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767286,
+      "sunset": 1798804705,
+      "dayLengthSeconds": 37419,
+      "readingAt": 1798827293
+    },
+    "116": {
+      "temp": 12.41,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767332,
+      "sunset": 1798804729,
+      "dayLengthSeconds": 37397,
+      "readingAt": 1798827294
+    },
+    "117": {
+      "temp": 12.51,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767221,
+      "sunset": 1798804640,
+      "dayLengthSeconds": 37419,
+      "readingAt": 1798827295
+    },
+    "118": {
+      "temp": 12.16,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798767296,
+      "sunset": 1798804516,
+      "dayLengthSeconds": 37220,
+      "readingAt": 1798827296
+    },
+    "119": {
+      "temp": 12.48,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767318,
+      "sunset": 1798804596,
+      "dayLengthSeconds": 37278,
+      "readingAt": 1798827297
+    },
+    "120": {
+      "temp": 12.53,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767271,
+      "sunset": 1798804567,
+      "dayLengthSeconds": 37296,
+      "readingAt": 1798827298
+    },
+    "121": {
+      "temp": 12.57,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798767222,
+      "sunset": 1798804519,
+      "dayLengthSeconds": 37297,
+      "readingAt": 1798827299
+    },
+    "122": {
+      "temp": 12.55,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767211,
+      "sunset": 1798804583,
+      "dayLengthSeconds": 37372,
+      "readingAt": 1798827301
+    },
+    "123": {
+      "temp": 12.53,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767258,
+      "sunset": 1798804588,
+      "dayLengthSeconds": 37330,
+      "readingAt": 1798827302
+    },
+    "124": {
+      "temp": 12.53,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767258,
+      "sunset": 1798804588,
+      "dayLengthSeconds": 37330,
+      "readingAt": 1798827302
+    },
+    "125": {
+      "temp": 12.53,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767261,
+      "sunset": 1798804592,
+      "dayLengthSeconds": 37331,
+      "readingAt": 1798827304
+    },
+    "126": {
+      "temp": 12.45,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767314,
+      "sunset": 1798804667,
+      "dayLengthSeconds": 37353,
+      "readingAt": 1798827305
+    },
+    "127": {
+      "temp": 12.45,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798767202,
+      "sunset": 1798804463,
+      "dayLengthSeconds": 37261,
+      "readingAt": 1798827306
+    },
+    "128": {
+      "temp": 12.61,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798767180,
+      "sunset": 1798804488,
+      "dayLengthSeconds": 37308,
+      "readingAt": 1798827308
+    },
+    "129": {
+      "temp": 12.42,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798767105,
+      "sunset": 1798804395,
+      "dayLengthSeconds": 37290,
+      "readingAt": 1798827309
+    },
+    "130": {
+      "temp": 12.61,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767152,
+      "sunset": 1798804496,
+      "dayLengthSeconds": 37344,
+      "readingAt": 1798827310
+    },
+    "131": {
+      "temp": 12.53,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767154,
+      "sunset": 1798804575,
+      "dayLengthSeconds": 37421,
+      "readingAt": 1798827311
+    },
+    "132": {
+      "temp": 12.57,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767089,
+      "sunset": 1798804589,
+      "dayLengthSeconds": 37500,
+      "readingAt": 1798827312
+    },
+    "133": {
+      "temp": 12.54,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767131,
+      "sunset": 1798804568,
+      "dayLengthSeconds": 37437,
+      "readingAt": 1798827313
+    },
+    "134": {
+      "temp": 12.64,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767057,
+      "sunset": 1798804467,
+      "dayLengthSeconds": 37410,
+      "readingAt": 1798827315
+    },
+    "135": {
+      "temp": 12.65,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767077,
+      "sunset": 1798804535,
+      "dayLengthSeconds": 37458,
+      "readingAt": 1798827316
+    },
+    "136": {
+      "temp": 12.65,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767078,
+      "sunset": 1798804537,
+      "dayLengthSeconds": 37459,
+      "readingAt": 1798827317
+    },
+    "137": {
+      "temp": 12.99,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766992,
+      "sunset": 1798804302,
+      "dayLengthSeconds": 37310,
+      "readingAt": 1798827318
+    },
+    "138": {
+      "temp": 13.13,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798766884,
+      "sunset": 1798804227,
+      "dayLengthSeconds": 37343,
+      "readingAt": 1798827319
+    },
+    "139": {
+      "temp": 12.96,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798766970,
+      "sunset": 1798804376,
+      "dayLengthSeconds": 37406,
+      "readingAt": 1798827320
+    },
+    "140": {
+      "temp": 13.33,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766881,
+      "sunset": 1798804321,
+      "dayLengthSeconds": 37440,
+      "readingAt": 1798827322
+    },
+    "141": {
+      "temp": 13.64,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766811,
+      "sunset": 1798804238,
+      "dayLengthSeconds": 37427,
+      "readingAt": 1798827323
+    },
+    "142": {
+      "temp": 13.33,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766881,
+      "sunset": 1798804321,
+      "dayLengthSeconds": 37440,
+      "readingAt": 1798827322
+    },
+    "143": {
+      "temp": 13.02,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798766925,
+      "sunset": 1798804392,
+      "dayLengthSeconds": 37467,
+      "readingAt": 1798827325
+    },
+    "144": {
+      "temp": 12.7,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767023,
+      "sunset": 1798804470,
+      "dayLengthSeconds": 37447,
+      "readingAt": 1798827326
+    },
+    "145": {
+      "temp": 12.81,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798766917,
+      "sunset": 1798804430,
+      "dayLengthSeconds": 37513,
+      "readingAt": 1798827327
+    },
+    "146": {
+      "temp": 12.81,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766858,
+      "sunset": 1798804398,
+      "dayLengthSeconds": 37540,
+      "readingAt": 1798827329
+    },
+    "147": {
+      "temp": 13.2,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798766866,
+      "sunset": 1798804354,
+      "dayLengthSeconds": 37488,
+      "readingAt": 1798827330
+    },
+    "148": {
+      "temp": 13.34,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798766820,
+      "sunset": 1798804320,
+      "dayLengthSeconds": 37500,
+      "readingAt": 1798827331
+    },
+    "149": {
+      "temp": 12.97,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766767,
+      "sunset": 1798804327,
+      "dayLengthSeconds": 37560,
+      "readingAt": 1798827332
+    },
+    "150": {
+      "temp": 12.83,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766840,
+      "sunset": 1798804380,
+      "dayLengthSeconds": 37540,
+      "readingAt": 1798827333
+    },
+    "151": {
+      "temp": 12.58,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798766712,
+      "sunset": 1798804322,
+      "dayLengthSeconds": 37610,
+      "readingAt": 1798827334
+    },
+    "152": {
+      "temp": 12.15,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798766779,
+      "sunset": 1798804395,
+      "dayLengthSeconds": 37616,
+      "readingAt": 1798827336
+    },
+    "153": {
+      "temp": 12.55,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798766877,
+      "sunset": 1798804448,
+      "dayLengthSeconds": 37571,
+      "readingAt": 1798827337
+    },
+    "154": {
+      "temp": 12.43,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798766910,
+      "sunset": 1798804523,
+      "dayLengthSeconds": 37613,
+      "readingAt": 1798827338
+    },
+    "155": {
+      "temp": 12.61,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767041,
+      "sunset": 1798804561,
+      "dayLengthSeconds": 37520,
+      "readingAt": 1798827339
+    },
+    "156": {
+      "temp": 12.49,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798766968,
+      "sunset": 1798804547,
+      "dayLengthSeconds": 37579,
+      "readingAt": 1798827340
+    },
+    "157": {
+      "temp": 12.65,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798766941,
+      "sunset": 1798804492,
+      "dayLengthSeconds": 37551,
+      "readingAt": 1798827341
+    },
+    "158": {
+      "temp": 12.33,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798766989,
+      "sunset": 1798804602,
+      "dayLengthSeconds": 37613,
+      "readingAt": 1798827342
+    },
+    "159": {
+      "temp": 12.32,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766931,
+      "sunset": 1798804588,
+      "dayLengthSeconds": 37657,
+      "readingAt": 1798827344
+    },
+    "160": {
+      "temp": 12.28,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766891,
+      "sunset": 1798804542,
+      "dayLengthSeconds": 37651,
+      "readingAt": 1798827345
+    },
+    "161": {
+      "temp": 11.95,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766829,
+      "sunset": 1798804499,
+      "dayLengthSeconds": 37670,
+      "readingAt": 1798827346
+    },
+    "162": {
+      "temp": 12.16,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766878,
+      "sunset": 1798804594,
+      "dayLengthSeconds": 37716,
+      "readingAt": 1798827347
+    },
+    "163": {
+      "temp": 11.93,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798766825,
+      "sunset": 1798804579,
+      "dayLengthSeconds": 37754,
+      "readingAt": 1798827348
+    },
+    "164": {
+      "temp": 12,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766753,
+      "sunset": 1798804498,
+      "dayLengthSeconds": 37745,
+      "readingAt": 1798827349
+    },
+    "165": {
+      "temp": 11.87,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798766767,
+      "sunset": 1798804570,
+      "dayLengthSeconds": 37803,
+      "readingAt": 1798827351
+    },
+    "166": {
+      "temp": 11.87,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766660,
+      "sunset": 1798804547,
+      "dayLengthSeconds": 37887,
+      "readingAt": 1798827352
+    },
+    "167": {
+      "temp": 11.85,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766688,
+      "sunset": 1798804514,
+      "dayLengthSeconds": 37826,
+      "readingAt": 1798827353
+    },
+    "168": {
+      "temp": 11.97,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766762,
+      "sunset": 1798804470,
+      "dayLengthSeconds": 37708,
+      "readingAt": 1798827354
+    },
+    "169": {
+      "temp": 12.05,
+      "description": "mist",
+      "timezone": 19800,
+      "sunrise": 1798766695,
+      "sunset": 1798804421,
+      "dayLengthSeconds": 37726,
+      "readingAt": 1798827034
+    },
+    "170": {
+      "temp": 11.99,
+      "description": "mist",
+      "timezone": 19800,
+      "sunrise": 1798766704,
+      "sunset": 1798804456,
+      "dayLengthSeconds": 37752,
+      "readingAt": 1798827356
+    },
+    "171": {
+      "temp": 11.99,
+      "description": "mist",
+      "timezone": 19800,
+      "sunrise": 1798766716,
+      "sunset": 1798804440,
+      "dayLengthSeconds": 37724,
+      "readingAt": 1798827358
+    },
+    "172": {
+      "temp": 12.05,
+      "description": "mist",
+      "timezone": 19800,
+      "sunrise": 1798766695,
+      "sunset": 1798804421,
+      "dayLengthSeconds": 37726,
+      "readingAt": 1798827034
+    },
+    "173": {
+      "temp": 12.05,
+      "description": "mist",
+      "timezone": 19800,
+      "sunrise": 1798766695,
+      "sunset": 1798804421,
+      "dayLengthSeconds": 37726,
+      "readingAt": 1798827034
+    },
+    "174": {
+      "temp": 12.05,
+      "description": "mist",
+      "timezone": 19800,
+      "sunrise": 1798766695,
+      "sunset": 1798804421,
+      "dayLengthSeconds": 37726,
+      "readingAt": 1798827034
+    },
+    "175": {
+      "temp": 11.99,
+      "description": "mist",
+      "timezone": 19800,
+      "sunrise": 1798766689,
+      "sunset": 1798804425,
+      "dayLengthSeconds": 37736,
+      "readingAt": 1798827362
+    },
+    "176": {
+      "temp": 12.01,
+      "description": "mist",
+      "timezone": 19800,
+      "sunrise": 1798766667,
+      "sunset": 1798804435,
+      "dayLengthSeconds": 37768,
+      "readingAt": 1798827363
+    },
+    "177": {
+      "temp": 11.92,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798766607,
+      "sunset": 1798804428,
+      "dayLengthSeconds": 37821,
+      "readingAt": 1798827365
+    },
+    "178": {
+      "temp": 12.27,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798766510,
+      "sunset": 1798804354,
+      "dayLengthSeconds": 37844,
+      "readingAt": 1798827366
+    },
+    "179": {
+      "temp": 11.95,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766579,
+      "sunset": 1798804431,
+      "dayLengthSeconds": 37852,
+      "readingAt": 1798827367
+    },
+    "180": {
+      "temp": 12.08,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766545,
+      "sunset": 1798804432,
+      "dayLengthSeconds": 37887,
+      "readingAt": 1798827368
+    },
+    "181": {
+      "temp": 11.94,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766470,
+      "sunset": 1798804406,
+      "dayLengthSeconds": 37936,
+      "readingAt": 1798827369
+    },
+    "182": {
+      "temp": 11.9,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766634,
+      "sunset": 1798804540,
+      "dayLengthSeconds": 37906,
+      "readingAt": 1798827370
+    },
+    "183": {
+      "temp": 11.61,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766490,
+      "sunset": 1798804458,
+      "dayLengthSeconds": 37968,
+      "readingAt": 1798827371
+    },
+    "184": {
+      "temp": 12.38,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798766484,
+      "sunset": 1798804310,
+      "dayLengthSeconds": 37826,
+      "readingAt": 1798827373
+    },
+    "185": {
+      "temp": 12.18,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766438,
+      "sunset": 1798804328,
+      "dayLengthSeconds": 37890,
+      "readingAt": 1798827374
+    },
+    "186": {
+      "temp": 12.05,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766400,
+      "sunset": 1798804304,
+      "dayLengthSeconds": 37904,
+      "readingAt": 1798827375
+    },
+    "187": {
+      "temp": 12.31,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798766423,
+      "sunset": 1798804262,
+      "dayLengthSeconds": 37839,
+      "readingAt": 1798827376
+    },
+    "188": {
+      "temp": 12.01,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766351,
+      "sunset": 1798804228,
+      "dayLengthSeconds": 37877,
+      "readingAt": 1798827377
+    },
+    "189": {
+      "temp": 11.79,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766280,
+      "sunset": 1798804203,
+      "dayLengthSeconds": 37923,
+      "readingAt": 1798827378
+    },
+    "190": {
+      "temp": 11.82,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766297,
+      "sunset": 1798804205,
+      "dayLengthSeconds": 37908,
+      "readingAt": 1798827379
+    },
+    "191": {
+      "temp": 11.85,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766267,
+      "sunset": 1798804167,
+      "dayLengthSeconds": 37900,
+      "readingAt": 1798827381
+    },
+    "192": {
+      "temp": 12.27,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767175,
+      "sunset": 1798804720,
+      "dayLengthSeconds": 37545,
+      "readingAt": 1798827382
+    },
+    "193": {
+      "temp": 12.54,
+      "description": "broken clouds",
+      "timezone": 19800,
+      "sunrise": 1798767108,
+      "sunset": 1798804656,
+      "dayLengthSeconds": 37548,
+      "readingAt": 1798827383
+    },
+    "194": {
+      "temp": 12.39,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767090,
+      "sunset": 1798804679,
+      "dayLengthSeconds": 37589,
+      "readingAt": 1798827384
+    },
+    "195": {
+      "temp": 12.54,
+      "description": "broken clouds",
+      "timezone": 19800,
+      "sunrise": 1798767111,
+      "sunset": 1798804658,
+      "dayLengthSeconds": 37547,
+      "readingAt": 1798827385
+    },
+    "196": {
+      "temp": 12.46,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767082,
+      "sunset": 1798804731,
+      "dayLengthSeconds": 37649,
+      "readingAt": 1798827386
+    },
+    "197": {
+      "temp": 12.46,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798766997,
+      "sunset": 1798804705,
+      "dayLengthSeconds": 37708,
+      "readingAt": 1798827388
+    },
+    "198": {
+      "temp": 12.4,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798766968,
+      "sunset": 1798804643,
+      "dayLengthSeconds": 37675,
+      "readingAt": 1798827389
+    },
+    "199": {
+      "temp": 12.03,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767191,
+      "sunset": 1798804910,
+      "dayLengthSeconds": 37719,
+      "readingAt": 1798827390
+    },
+    "200": {
+      "temp": 12.02,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798767151,
+      "sunset": 1798804892,
+      "dayLengthSeconds": 37741,
+      "readingAt": 1798827391
+    },
+    "201": {
+      "temp": 12.12,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798767097,
+      "sunset": 1798804850,
+      "dayLengthSeconds": 37753,
+      "readingAt": 1798827392
+    },
+    "202": {
+      "temp": 12.36,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798767034,
+      "sunset": 1798804773,
+      "dayLengthSeconds": 37739,
+      "readingAt": 1798827393
+    },
+    "203": {
+      "temp": 11.98,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798767003,
+      "sunset": 1798804786,
+      "dayLengthSeconds": 37783,
+      "readingAt": 1798827395
+    },
+    "204": {
+      "temp": 11.63,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766991,
+      "sunset": 1798804817,
+      "dayLengthSeconds": 37826,
+      "readingAt": 1798827396
+    },
+    "205": {
+      "temp": 12.2,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766954,
+      "sunset": 1798804724,
+      "dayLengthSeconds": 37770,
+      "readingAt": 1798827397
+    },
+    "206": {
+      "temp": 11.87,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766881,
+      "sunset": 1798804715,
+      "dayLengthSeconds": 37834,
+      "readingAt": 1798827398
+    },
+    "207": {
+      "temp": 11.61,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798766949,
+      "sunset": 1798804797,
+      "dayLengthSeconds": 37848,
+      "readingAt": 1798827399
+    },
+    "208": {
+      "temp": 11.7,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798766893,
+      "sunset": 1798804775,
+      "dayLengthSeconds": 37882,
+      "readingAt": 1798827400
+    },
+    "209": {
+      "temp": 12.36,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766904,
+      "sunset": 1798804630,
+      "dayLengthSeconds": 37726,
+      "readingAt": 1798827401
+    },
+    "210": {
+      "temp": 12.01,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766827,
+      "sunset": 1798804615,
+      "dayLengthSeconds": 37788,
+      "readingAt": 1798827403
+    },
+    "211": {
+      "temp": 12.04,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766821,
+      "sunset": 1798804632,
+      "dayLengthSeconds": 37811,
+      "readingAt": 1798827404
+    },
+    "212": {
+      "temp": 11.97,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766797,
+      "sunset": 1798804625,
+      "dayLengthSeconds": 37828,
+      "readingAt": 1798827405
+    },
+    "213": {
+      "temp": 12.04,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766821,
+      "sunset": 1798804632,
+      "dayLengthSeconds": 37811,
+      "readingAt": 1798827404
+    },
+    "214": {
+      "temp": 12.04,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766821,
+      "sunset": 1798804632,
+      "dayLengthSeconds": 37811,
+      "readingAt": 1798827404
+    },
+    "215": {
+      "temp": 11.95,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798766788,
+      "sunset": 1798804620,
+      "dayLengthSeconds": 37832,
+      "readingAt": 1798827408
+    },
+    "216": {
+      "temp": 11.95,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798766782,
+      "sunset": 1798804613,
+      "dayLengthSeconds": 37831,
+      "readingAt": 1798827412
+    },
+    "217": {
+      "temp": 12.04,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766821,
+      "sunset": 1798804632,
+      "dayLengthSeconds": 37811,
+      "readingAt": 1798827404
+    },
+    "218": {
+      "temp": 11.83,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798766795,
+      "sunset": 1798804695,
+      "dayLengthSeconds": 37900,
+      "readingAt": 1798827414
+    },
+    "219": {
+      "temp": 11.6,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798767043,
+      "sunset": 1798804918,
+      "dayLengthSeconds": 37875,
+      "readingAt": 1798827415
+    },
+    "220": {
+      "temp": 11.94,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766890,
+      "sunset": 1798804803,
+      "dayLengthSeconds": 37913,
+      "readingAt": 1798827416
+    },
+    "221": {
+      "temp": 11.84,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766947,
+      "sunset": 1798804890,
+      "dayLengthSeconds": 37943,
+      "readingAt": 1798827417
+    },
+    "222": {
+      "temp": 13.25,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798767090,
+      "sunset": 1798805222,
+      "dayLengthSeconds": 38132,
+      "readingAt": 1798827419
+    },
+    "223": {
+      "temp": 13.13,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798767088,
+      "sunset": 1798805171,
+      "dayLengthSeconds": 38083,
+      "readingAt": 1798827420
+    },
+    "224": {
+      "temp": 12.87,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766927,
+      "sunset": 1798805059,
+      "dayLengthSeconds": 38132,
+      "readingAt": 1798827421
+    },
+    "225": {
+      "temp": 12.27,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766928,
+      "sunset": 1798804980,
+      "dayLengthSeconds": 38052,
+      "readingAt": 1798827422
+    },
+    "226": {
+      "temp": 13.43,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798767032,
+      "sunset": 1798805304,
+      "dayLengthSeconds": 38272,
+      "readingAt": 1798827423
+    },
+    "227": {
+      "temp": 13.29,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766942,
+      "sunset": 1798805240,
+      "dayLengthSeconds": 38298,
+      "readingAt": 1798827424
+    },
+    "228": {
+      "temp": 11.93,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766773,
+      "sunset": 1798804727,
+      "dayLengthSeconds": 37954,
+      "readingAt": 1798827426
+    },
+    "229": {
+      "temp": 11.96,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766870,
+      "sunset": 1798804914,
+      "dayLengthSeconds": 38044,
+      "readingAt": 1798827427
+    },
+    "230": {
+      "temp": 12.42,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766756,
+      "sunset": 1798804878,
+      "dayLengthSeconds": 38122,
+      "readingAt": 1798827428
+    },
+    "231": {
+      "temp": 12.17,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766799,
+      "sunset": 1798804893,
+      "dayLengthSeconds": 38094,
+      "readingAt": 1798827429
+    },
+    "232": {
+      "temp": 12.09,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766639,
+      "sunset": 1798804679,
+      "dayLengthSeconds": 38040,
+      "readingAt": 1798827430
+    },
+    "233": {
+      "temp": 12.17,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766590,
+      "sunset": 1798804647,
+      "dayLengthSeconds": 38057,
+      "readingAt": 1798827431
+    },
+    "234": {
+      "temp": 12.08,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766600,
+      "sunset": 1798804747,
+      "dayLengthSeconds": 38147,
+      "readingAt": 1798827432
+    },
+    "235": {
+      "temp": 12.25,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766669,
+      "sunset": 1798804741,
+      "dayLengthSeconds": 38072,
+      "readingAt": 1798827434
+    },
+    "236": {
+      "temp": 12.21,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766496,
+      "sunset": 1798804635,
+      "dayLengthSeconds": 38139,
+      "readingAt": 1798827435
+    },
+    "237": {
+      "temp": 12.17,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766434,
+      "sunset": 1798804611,
+      "dayLengthSeconds": 38177,
+      "readingAt": 1798827436
+    },
+    "238": {
+      "temp": 11.8,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766741,
+      "sunset": 1798804659,
+      "dayLengthSeconds": 37918,
+      "readingAt": 1798827437
+    },
+    "239": {
+      "temp": 11.68,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766679,
+      "sunset": 1798804615,
+      "dayLengthSeconds": 37936,
+      "readingAt": 1798827438
+    },
+    "240": {
+      "temp": 11.64,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766610,
+      "sunset": 1798804574,
+      "dayLengthSeconds": 37964,
+      "readingAt": 1798827439
+    },
+    "241": {
+      "temp": 11.51,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766505,
+      "sunset": 1798804496,
+      "dayLengthSeconds": 37991,
+      "readingAt": 1798827441
+    },
+    "242": {
+      "temp": 11.68,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766645,
+      "sunset": 1798804594,
+      "dayLengthSeconds": 37949,
+      "readingAt": 1798827442
+    },
+    "243": {
+      "temp": 11.52,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766518,
+      "sunset": 1798804517,
+      "dayLengthSeconds": 37999,
+      "readingAt": 1798827443
+    },
+    "244": {
+      "temp": 11.49,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766330,
+      "sunset": 1798804311,
+      "dayLengthSeconds": 37981,
+      "readingAt": 1798827444
+    },
+    "245": {
+      "temp": 11.55,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766421,
+      "sunset": 1798804402,
+      "dayLengthSeconds": 37981,
+      "readingAt": 1798827445
+    },
+    "246": {
+      "temp": 11.4,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766417,
+      "sunset": 1798804431,
+      "dayLengthSeconds": 38014,
+      "readingAt": 1798827446
+    },
+    "247": {
+      "temp": 11.48,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766325,
+      "sunset": 1798804316,
+      "dayLengthSeconds": 37991,
+      "readingAt": 1798827447
+    },
+    "248": {
+      "temp": 11.59,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766336,
+      "sunset": 1798804305,
+      "dayLengthSeconds": 37969,
+      "readingAt": 1798827449
+    },
+    "249": {
+      "temp": 11.64,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766276,
+      "sunset": 1798804240,
+      "dayLengthSeconds": 37964,
+      "readingAt": 1798827450
+    },
+    "250": {
+      "temp": 11.54,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766300,
+      "sunset": 1798804293,
+      "dayLengthSeconds": 37993,
+      "readingAt": 1798827451
+    },
+    "251": {
+      "temp": 11.34,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766453,
+      "sunset": 1798804485,
+      "dayLengthSeconds": 38032,
+      "readingAt": 1798827452
+    },
+    "252": {
+      "temp": 11.31,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766424,
+      "sunset": 1798804486,
+      "dayLengthSeconds": 38062,
+      "readingAt": 1798827453
+    },
+    "253": {
+      "temp": 12.06,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766351,
+      "sunset": 1798804438,
+      "dayLengthSeconds": 38087,
+      "readingAt": 1798827454
+    },
+    "254": {
+      "temp": 12.28,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766311,
+      "sunset": 1798804373,
+      "dayLengthSeconds": 38062,
+      "readingAt": 1798827456
+    },
+    "255": {
+      "temp": 12.08,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766321,
+      "sunset": 1798804363,
+      "dayLengthSeconds": 38042,
+      "readingAt": 1798827457
+    },
+    "256": {
+      "temp": 11.47,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766256,
+      "sunset": 1798804313,
+      "dayLengthSeconds": 38057,
+      "readingAt": 1798827458
+    },
+    "257": {
+      "temp": 11.62,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766186,
+      "sunset": 1798804282,
+      "dayLengthSeconds": 38096,
+      "readingAt": 1798827459
+    },
+    "258": {
+      "temp": 11.62,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766208,
+      "sunset": 1798804313,
+      "dayLengthSeconds": 38105,
+      "readingAt": 1798827460
+    },
+    "259": {
+      "temp": 11.75,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766200,
+      "sunset": 1798804359,
+      "dayLengthSeconds": 38159,
+      "readingAt": 1798827461
+    },
+    "260": {
+      "temp": 11.8,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766255,
+      "sunset": 1798804382,
+      "dayLengthSeconds": 38127,
+      "readingAt": 1798827462
+    },
+    "261": {
+      "temp": 12.45,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766318,
+      "sunset": 1798804405,
+      "dayLengthSeconds": 38087,
+      "readingAt": 1798827464
+    },
+    "262": {
+      "temp": 12.57,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766307,
+      "sunset": 1798804382,
+      "dayLengthSeconds": 38075,
+      "readingAt": 1798827465
+    },
+    "263": {
+      "temp": 12.09,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766289,
+      "sunset": 1798804396,
+      "dayLengthSeconds": 38107,
+      "readingAt": 1798827466
+    },
+    "264": {
+      "temp": 11.94,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766316,
+      "sunset": 1798804462,
+      "dayLengthSeconds": 38146,
+      "readingAt": 1798827467
+    },
+    "265": {
+      "temp": 12.09,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766192,
+      "sunset": 1798804386,
+      "dayLengthSeconds": 38194,
+      "readingAt": 1798827468
+    },
+    "266": {
+      "temp": 11.88,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798766698,
+      "sunset": 1798804370,
+      "dayLengthSeconds": 37672,
+      "readingAt": 1798827469
+    },
+    "267": {
+      "temp": 12.56,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766637,
+      "sunset": 1798804282,
+      "dayLengthSeconds": 37645,
+      "readingAt": 1798827471
+    },
+    "268": {
+      "temp": 11.94,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766648,
+      "sunset": 1798804353,
+      "dayLengthSeconds": 37705,
+      "readingAt": 1798827472
+    },
+    "269": {
+      "temp": 12.01,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798766601,
+      "sunset": 1798804333,
+      "dayLengthSeconds": 37732,
+      "readingAt": 1798827473
+    },
+    "270": {
+      "temp": 12.41,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766554,
+      "sunset": 1798804270,
+      "dayLengthSeconds": 37716,
+      "readingAt": 1798827474
+    },
+    "271": {
+      "temp": 12.48,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798766490,
+      "sunset": 1798804242,
+      "dayLengthSeconds": 37752,
+      "readingAt": 1798827475
+    },
+    "272": {
+      "temp": 12.1,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798766564,
+      "sunset": 1798804355,
+      "dayLengthSeconds": 37791,
+      "readingAt": 1798827476
+    },
+    "273": {
+      "temp": 12.33,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798766431,
+      "sunset": 1798804224,
+      "dayLengthSeconds": 37793,
+      "readingAt": 1798827478
+    },
+    "274": {
+      "temp": 12.29,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798766380,
+      "sunset": 1798804170,
+      "dayLengthSeconds": 37790,
+      "readingAt": 1798827479
+    },
+    "275": {
+      "temp": 12.47,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766387,
+      "sunset": 1798804129,
+      "dayLengthSeconds": 37742,
+      "readingAt": 1798827480
+    },
+    "276": {
+      "temp": 12.27,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798766316,
+      "sunset": 1798804114,
+      "dayLengthSeconds": 37798,
+      "readingAt": 1798827481
+    },
+    "277": {
+      "temp": 12.06,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766232,
+      "sunset": 1798804063,
+      "dayLengthSeconds": 37831,
+      "readingAt": 1798827482
+    },
+    "278": {
+      "temp": 12.11,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766246,
+      "sunset": 1798804049,
+      "dayLengthSeconds": 37803,
+      "readingAt": 1798827483
+    },
+    "279": {
+      "temp": 11.49,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766176,
+      "sunset": 1798804004,
+      "dayLengthSeconds": 37828,
+      "readingAt": 1798827484
+    },
+    "280": {
+      "temp": 11.99,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766196,
+      "sunset": 1798804061,
+      "dayLengthSeconds": 37865,
+      "readingAt": 1798827486
+    },
+    "281": {
+      "temp": 12.12,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766258,
+      "sunset": 1798804090,
+      "dayLengthSeconds": 37832,
+      "readingAt": 1798827487
+    },
+    "282": {
+      "temp": 13.24,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766687,
+      "sunset": 1798804156,
+      "dayLengthSeconds": 37469,
+      "readingAt": 1798827488
+    },
+    "283": {
+      "temp": 13.28,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766695,
+      "sunset": 1798804157,
+      "dayLengthSeconds": 37462,
+      "readingAt": 1798827489
+    },
+    "284": {
+      "temp": 13.23,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766671,
+      "sunset": 1798804155,
+      "dayLengthSeconds": 37484,
+      "readingAt": 1798827490
+    },
+    "285": {
+      "temp": 13.4,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766697,
+      "sunset": 1798804218,
+      "dayLengthSeconds": 37521,
+      "readingAt": 1798827491
+    },
+    "286": {
+      "temp": 13.19,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766634,
+      "sunset": 1798804171,
+      "dayLengthSeconds": 37537,
+      "readingAt": 1798827493
+    },
+    "287": {
+      "temp": 12.99,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766567,
+      "sunset": 1798804151,
+      "dayLengthSeconds": 37584,
+      "readingAt": 1798827494
+    },
+    "288": {
+      "temp": 12.91,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766603,
+      "sunset": 1798804226,
+      "dayLengthSeconds": 37623,
+      "readingAt": 1798827495
+    },
+    "289": {
+      "temp": 12.74,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766570,
+      "sunset": 1798804076,
+      "dayLengthSeconds": 37506,
+      "readingAt": 1798827496
+    },
+    "290": {
+      "temp": 12.95,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766521,
+      "sunset": 1798804077,
+      "dayLengthSeconds": 37556,
+      "readingAt": 1798827497
+    },
+    "291": {
+      "temp": 12.88,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766430,
+      "sunset": 1798803980,
+      "dayLengthSeconds": 37550,
+      "readingAt": 1798827498
+    },
+    "292": {
+      "temp": 13.02,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766399,
+      "sunset": 1798803949,
+      "dayLengthSeconds": 37550,
+      "readingAt": 1798827499
+    },
+    "293": {
+      "temp": 12.87,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798766403,
+      "sunset": 1798804008,
+      "dayLengthSeconds": 37605,
+      "readingAt": 1798827501
+    },
+    "294": {
+      "temp": 12.87,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766470,
+      "sunset": 1798804051,
+      "dayLengthSeconds": 37581,
+      "readingAt": 1798827502
+    },
+    "295": {
+      "temp": 12.94,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798766460,
+      "sunset": 1798804075,
+      "dayLengthSeconds": 37615,
+      "readingAt": 1798827503
+    },
+    "296": {
+      "temp": 12.79,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766490,
+      "sunset": 1798804141,
+      "dayLengthSeconds": 37651,
+      "readingAt": 1798827504
+    },
+    "297": {
+      "temp": 12.86,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766540,
+      "sunset": 1798804173,
+      "dayLengthSeconds": 37633,
+      "readingAt": 1798827505
+    },
+    "298": {
+      "temp": 12.78,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766551,
+      "sunset": 1798804205,
+      "dayLengthSeconds": 37654,
+      "readingAt": 1798827506
+    },
+    "299": {
+      "temp": 12.62,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766462,
+      "sunset": 1798804160,
+      "dayLengthSeconds": 37698,
+      "readingAt": 1798827508
+    },
+    "300": {
+      "temp": 12.66,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798766418,
+      "sunset": 1798804093,
+      "dayLengthSeconds": 37675,
+      "readingAt": 1798827509
+    },
+    "301": {
+      "temp": 12.48,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766358,
+      "sunset": 1798804061,
+      "dayLengthSeconds": 37703,
+      "readingAt": 1798827510
+    },
+    "302": {
+      "temp": 12.66,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798766284,
+      "sunset": 1798803868,
+      "dayLengthSeconds": 37584,
+      "readingAt": 1798827511
+    },
+    "303": {
+      "temp": 12.14,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766239,
+      "sunset": 1798803857,
+      "dayLengthSeconds": 37618,
+      "readingAt": 1798827512
+    },
+    "304": {
+      "temp": 12.32,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766262,
+      "sunset": 1798803903,
+      "dayLengthSeconds": 37641,
+      "readingAt": 1798827513
+    },
+    "305": {
+      "temp": 12.86,
+      "description": "scattered clouds",
+      "timezone": 19800,
+      "sunrise": 1798766337,
+      "sunset": 1798803939,
+      "dayLengthSeconds": 37602,
+      "readingAt": 1798827514
+    },
+    "306": {
+      "temp": 12.75,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766332,
+      "sunset": 1798803968,
+      "dayLengthSeconds": 37636,
+      "readingAt": 1798827516
+    },
+    "307": {
+      "temp": 12.37,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766322,
+      "sunset": 1798804064,
+      "dayLengthSeconds": 37742,
+      "readingAt": 1798827517
+    },
+    "308": {
+      "temp": 12.29,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766293,
+      "sunset": 1798804041,
+      "dayLengthSeconds": 37748,
+      "readingAt": 1798827518
+    },
+    "309": {
+      "temp": 12.12,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766274,
+      "sunset": 1798803954,
+      "dayLengthSeconds": 37680,
+      "readingAt": 1798827519
+    },
+    "310": {
+      "temp": 12.12,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766264,
+      "sunset": 1798804003,
+      "dayLengthSeconds": 37739,
+      "readingAt": 1798827520
+    },
+    "311": {
+      "temp": 11.55,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766220,
+      "sunset": 1798803984,
+      "dayLengthSeconds": 37764,
+      "readingAt": 1798827521
+    },
+    "312": {
+      "temp": 10.79,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766193,
+      "sunset": 1798803886,
+      "dayLengthSeconds": 37693,
+      "readingAt": 1798827523
+    },
+    "313": {
+      "temp": 10.6,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766176,
+      "sunset": 1798803923,
+      "dayLengthSeconds": 37747,
+      "readingAt": 1798827524
+    },
+    "314": {
+      "temp": 11,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766161,
+      "sunset": 1798803966,
+      "dayLengthSeconds": 37805,
+      "readingAt": 1798827525
+    },
+    "315": {
+      "temp": 10.81,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766170,
+      "sunset": 1798803832,
+      "dayLengthSeconds": 37662,
+      "readingAt": 1798827526
+    },
+    "316": {
+      "temp": 12.33,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766177,
+      "sunset": 1798803753,
+      "dayLengthSeconds": 37576,
+      "readingAt": 1798827527
+    },
+    "317": {
+      "temp": 11.72,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766059,
+      "sunset": 1798803708,
+      "dayLengthSeconds": 37649,
+      "readingAt": 1798827528
+    },
+    "318": {
+      "temp": 11.1,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766107,
+      "sunset": 1798803756,
+      "dayLengthSeconds": 37649,
+      "readingAt": 1798827530
+    },
+    "319": {
+      "temp": 9.99,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766112,
+      "sunset": 1798803799,
+      "dayLengthSeconds": 37687,
+      "readingAt": 1798827531
+    },
+    "320": {
+      "temp": 10.63,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766161,
+      "sunset": 1798803841,
+      "dayLengthSeconds": 37680,
+      "readingAt": 1798827532
+    },
+    "321": {
+      "temp": 9.98,
+      "description": "fog",
+      "timezone": 19800,
+      "sunrise": 1798766073,
+      "sunset": 1798803804,
+      "dayLengthSeconds": 37731,
+      "readingAt": 1798827533
+    },
+    "322": {
+      "temp": 9.99,
+      "description": "fog",
+      "timezone": 19800,
+      "sunrise": 1798766098,
+      "sunset": 1798803847,
+      "dayLengthSeconds": 37749,
+      "readingAt": 1798827534
+    },
+    "323": {
+      "temp": 9.99,
+      "description": "fog",
+      "timezone": 19800,
+      "sunrise": 1798766086,
+      "sunset": 1798803815,
+      "dayLengthSeconds": 37729,
+      "readingAt": 1798827535
+    },
+    "324": {
+      "temp": 10.05,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766137,
+      "sunset": 1798803889,
+      "dayLengthSeconds": 37752,
+      "readingAt": 1798827536
+    },
+    "325": {
+      "temp": 10,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766118,
+      "sunset": 1798803893,
+      "dayLengthSeconds": 37775,
+      "readingAt": 1798827538
+    },
+    "326": {
+      "temp": 10.01,
+      "description": "fog",
+      "timezone": 19800,
+      "sunrise": 1798766036,
+      "sunset": 1798803813,
+      "dayLengthSeconds": 37777,
+      "readingAt": 1798827539
+    },
+    "327": {
+      "temp": 10.02,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766080,
+      "sunset": 1798803884,
+      "dayLengthSeconds": 37804,
+      "readingAt": 1798827540
+    },
+    "328": {
+      "temp": 11.16,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766010,
+      "sunset": 1798803882,
+      "dayLengthSeconds": 37872,
+      "readingAt": 1798827541
+    },
+    "329": {
+      "temp": 11.54,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798765985,
+      "sunset": 1798803691,
+      "dayLengthSeconds": 37706,
+      "readingAt": 1798827542
+    },
+    "330": {
+      "temp": 11.67,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798765974,
+      "sunset": 1798803687,
+      "dayLengthSeconds": 37713,
+      "readingAt": 1798827543
+    },
+    "331": {
+      "temp": 12.62,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798765904,
+      "sunset": 1798803661,
+      "dayLengthSeconds": 37757,
+      "readingAt": 1798827545
+    },
+    "332": {
+      "temp": 12.04,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798765929,
+      "sunset": 1798803699,
+      "dayLengthSeconds": 37770,
+      "readingAt": 1798827546
+    },
+    "333": {
+      "temp": 11.07,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798765975,
+      "sunset": 1798803729,
+      "dayLengthSeconds": 37754,
+      "readingAt": 1798827547
+    },
+    "334": {
+      "temp": 9.99,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766011,
+      "sunset": 1798803766,
+      "dayLengthSeconds": 37755,
+      "readingAt": 1798827548
+    },
+    "335": {
+      "temp": 10.92,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766005,
+      "sunset": 1798803719,
+      "dayLengthSeconds": 37714,
+      "readingAt": 1798827549
+    },
+    "336": {
+      "temp": 10.77,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766004,
+      "sunset": 1798803835,
+      "dayLengthSeconds": 37831,
+      "readingAt": 1798827550
+    },
+    "337": {
+      "temp": 10.92,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798765971,
+      "sunset": 1798803787,
+      "dayLengthSeconds": 37816,
+      "readingAt": 1798827551
+    },
+    "338": {
+      "temp": 11.38,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798765947,
+      "sunset": 1798803743,
+      "dayLengthSeconds": 37796,
+      "readingAt": 1798827553
+    },
+    "339": {
+      "temp": 10.92,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798765970,
+      "sunset": 1798803768,
+      "dayLengthSeconds": 37798,
+      "readingAt": 1798827554
+    },
+    "340": {
+      "temp": 12.22,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798765887,
+      "sunset": 1798803751,
+      "dayLengthSeconds": 37864,
+      "readingAt": 1798827555
+    },
+    "341": {
+      "temp": 11.95,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798765912,
+      "sunset": 1798803779,
+      "dayLengthSeconds": 37867,
+      "readingAt": 1798827556
+    },
+    "342": {
+      "temp": 11.48,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798765957,
+      "sunset": 1798803829,
+      "dayLengthSeconds": 37872,
+      "readingAt": 1798827557
+    },
+    "343": {
+      "temp": 11.63,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766148,
+      "sunset": 1798804008,
+      "dayLengthSeconds": 37860,
+      "readingAt": 1798827558
+    },
+    "344": {
+      "temp": 11.57,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766073,
+      "sunset": 1798804084,
+      "dayLengthSeconds": 38011,
+      "readingAt": 1798827560
+    },
+    "345": {
+      "temp": 11.32,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766062,
+      "sunset": 1798803945,
+      "dayLengthSeconds": 37883,
+      "readingAt": 1798827561
+    },
+    "346": {
+      "temp": 11.68,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766036,
+      "sunset": 1798803957,
+      "dayLengthSeconds": 37921,
+      "readingAt": 1798827562
+    },
+    "347": {
+      "temp": 11.67,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766060,
+      "sunset": 1798803985,
+      "dayLengthSeconds": 37925,
+      "readingAt": 1798827563
+    },
+    "348": {
+      "temp": 11.72,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766088,
+      "sunset": 1798804016,
+      "dayLengthSeconds": 37928,
+      "readingAt": 1798827564
+    },
+    "349": {
+      "temp": 11.92,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766182,
+      "sunset": 1798804080,
+      "dayLengthSeconds": 37898,
+      "readingAt": 1798827565
+    },
+    "350": {
+      "temp": 11.74,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766148,
+      "sunset": 1798804094,
+      "dayLengthSeconds": 37946,
+      "readingAt": 1798827566
+    },
+    "351": {
+      "temp": 11.58,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766077,
+      "sunset": 1798804073,
+      "dayLengthSeconds": 37996,
+      "readingAt": 1798827568
+    },
+    "352": {
+      "temp": 11.62,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766053,
+      "sunset": 1798804026,
+      "dayLengthSeconds": 37973,
+      "readingAt": 1798827569
+    },
+    "353": {
+      "temp": 11.72,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798765953,
+      "sunset": 1798803853,
+      "dayLengthSeconds": 37900,
+      "readingAt": 1798827570
+    },
+    "354": {
+      "temp": 11.71,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798765979,
+      "sunset": 1798803894,
+      "dayLengthSeconds": 37915,
+      "readingAt": 1798827571
+    },
+    "355": {
+      "temp": 11.72,
+      "description": "few clouds",
+      "timezone": 19800,
+      "sunrise": 1798766007,
+      "sunset": 1798803943,
+      "dayLengthSeconds": 37936,
+      "readingAt": 1798827572
+    },
+    "356": {
+      "temp": 11.8,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798765952,
+      "sunset": 1798803911,
+      "dayLengthSeconds": 37959,
+      "readingAt": 1798827573
+    },
+    "357": {
+      "temp": 11.97,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798765907,
+      "sunset": 1798803817,
+      "dayLengthSeconds": 37910,
+      "readingAt": 1798827575
+    },
+    "358": {
+      "temp": 11.82,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798765819,
+      "sunset": 1798803823,
+      "dayLengthSeconds": 38004,
+      "readingAt": 1798827576
+    },
+    "359": {
+      "temp": 12.08,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798765853,
+      "sunset": 1798803789,
+      "dayLengthSeconds": 37936,
+      "readingAt": 1798827577
+    },
+    "360": {
+      "temp": 11.82,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798765817,
+      "sunset": 1798803816,
+      "dayLengthSeconds": 37999,
+      "readingAt": 1798827578
+    },
+    "361": {
+      "temp": 11.8,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798765790,
+      "sunset": 1798803794,
+      "dayLengthSeconds": 38004,
+      "readingAt": 1798827579
+    },
+    "362": {
+      "temp": 11.94,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798765786,
+      "sunset": 1798803760,
+      "dayLengthSeconds": 37974,
+      "readingAt": 1798827580
+    },
+    "363": {
+      "temp": 12.7,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798765710,
+      "sunset": 1798803711,
+      "dayLengthSeconds": 38001,
+      "readingAt": 1798827581
+    },
+    "364": {
+      "temp": 11.65,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766212,
+      "sunset": 1798804184,
+      "dayLengthSeconds": 37972,
+      "readingAt": 1798827583
+    },
+    "365": {
+      "temp": 11.83,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766179,
+      "sunset": 1798804107,
+      "dayLengthSeconds": 37928,
+      "readingAt": 1798827584
+    },
+    "366": {
+      "temp": 11.63,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766140,
+      "sunset": 1798804146,
+      "dayLengthSeconds": 38006,
+      "readingAt": 1798827585
+    },
+    "367": {
+      "temp": 11.64,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766164,
+      "sunset": 1798804145,
+      "dayLengthSeconds": 37981,
+      "readingAt": 1798827586
+    },
+    "368": {
+      "temp": 11.48,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766246,
+      "sunset": 1798804275,
+      "dayLengthSeconds": 38029,
+      "readingAt": 1798827587
+    },
+    "369": {
+      "temp": 11.56,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766197,
+      "sunset": 1798804218,
+      "dayLengthSeconds": 38021,
+      "readingAt": 1798827588
+    },
+    "370": {
+      "temp": 11.61,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766140,
+      "sunset": 1798804184,
+      "dayLengthSeconds": 38044,
+      "readingAt": 1798827590
+    },
+    "371": {
+      "temp": 11.57,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766121,
+      "sunset": 1798804140,
+      "dayLengthSeconds": 38019,
+      "readingAt": 1798827591
+    },
+    "372": {
+      "temp": 11.59,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766068,
+      "sunset": 1798804102,
+      "dayLengthSeconds": 38034,
+      "readingAt": 1798827592
+    },
+    "373": {
+      "temp": 11.68,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798765973,
+      "sunset": 1798803982,
+      "dayLengthSeconds": 38009,
+      "readingAt": 1798827594
+    },
+    "374": {
+      "temp": 11.74,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798765994,
+      "sunset": 1798804051,
+      "dayLengthSeconds": 38057,
+      "readingAt": 1798827595
+    },
+    "375": {
+      "temp": 11.68,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798765990,
+      "sunset": 1798803984,
+      "dayLengthSeconds": 37994,
+      "readingAt": 1798827596
+    },
+    "376": {
+      "temp": 11.77,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798765916,
+      "sunset": 1798803947,
+      "dayLengthSeconds": 38031,
+      "readingAt": 1798827597
+    },
+    "377": {
+      "temp": 11.77,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798765891,
+      "sunset": 1798803898,
+      "dayLengthSeconds": 38007,
+      "readingAt": 1798827599
+    },
+    "378": {
+      "temp": 11.79,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798765869,
+      "sunset": 1798803885,
+      "dayLengthSeconds": 38016,
+      "readingAt": 1798827600
+    },
+    "379": {
+      "temp": 11.75,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798765887,
+      "sunset": 1798803976,
+      "dayLengthSeconds": 38089,
+      "readingAt": 1798827601
+    },
+    "380": {
+      "temp": 11.72,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798765975,
+      "sunset": 1798804099,
+      "dayLengthSeconds": 38124,
+      "readingAt": 1798827602
+    },
+    "381": {
+      "temp": 11.73,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798765934,
+      "sunset": 1798804032,
+      "dayLengthSeconds": 38098,
+      "readingAt": 1798827603
+    },
+    "382": {
+      "temp": 11.74,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798765916,
+      "sunset": 1798804048,
+      "dayLengthSeconds": 38132,
+      "readingAt": 1798827605
+    },
+    "383": {
+      "temp": 12.13,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798765922,
+      "sunset": 1798804104,
+      "dayLengthSeconds": 38182,
+      "readingAt": 1798827606
+    },
+    "384": {
+      "temp": 11.63,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766071,
+      "sunset": 1798804144,
+      "dayLengthSeconds": 38073,
+      "readingAt": 1798827607
+    },
+    "385": {
+      "temp": 11.63,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766044,
+      "sunset": 1798804136,
+      "dayLengthSeconds": 38092,
+      "readingAt": 1798827608
+    },
+    "386": {
+      "temp": 11.67,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766024,
+      "sunset": 1798804129,
+      "dayLengthSeconds": 38105,
+      "readingAt": 1798827609
+    },
+    "387": {
+      "temp": 11.63,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766044,
+      "sunset": 1798804136,
+      "dayLengthSeconds": 38092,
+      "readingAt": 1798827608
+    },
+    "388": {
+      "temp": 11.67,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766014,
+      "sunset": 1798804117,
+      "dayLengthSeconds": 38103,
+      "readingAt": 1798827612
+    },
+    "389": {
+      "temp": 11.7,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766009,
+      "sunset": 1798804133,
+      "dayLengthSeconds": 38124,
+      "readingAt": 1798827613
+    },
+    "390": {
+      "temp": 11.66,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766017,
+      "sunset": 1798804129,
+      "dayLengthSeconds": 38112,
+      "readingAt": 1798827614
+    },
+    "391": {
+      "temp": 11.65,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766075,
+      "sunset": 1798804177,
+      "dayLengthSeconds": 38102,
+      "readingAt": 1798827615
+    },
+    "392": {
+      "temp": 11.64,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766121,
+      "sunset": 1798804218,
+      "dayLengthSeconds": 38097,
+      "readingAt": 1798827617
+    },
+    "393": {
+      "temp": 11.69,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766137,
+      "sunset": 1798804249,
+      "dayLengthSeconds": 38112,
+      "readingAt": 1798827618
+    },
+    "394": {
+      "temp": 11.76,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766108,
+      "sunset": 1798804235,
+      "dayLengthSeconds": 38127,
+      "readingAt": 1798827619
+    },
+    "395": {
+      "temp": 11.87,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766134,
+      "sunset": 1798804291,
+      "dayLengthSeconds": 38157,
+      "readingAt": 1798827620
+    },
+    "396": {
+      "temp": 12.03,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766090,
+      "sunset": 1798804249,
+      "dayLengthSeconds": 38159,
+      "readingAt": 1798827621
+    },
+    "397": {
+      "temp": 12.21,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766056,
+      "sunset": 1798804225,
+      "dayLengthSeconds": 38169,
+      "readingAt": 1798827622
+    },
+    "398": {
+      "temp": 12.17,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766013,
+      "sunset": 1798804182,
+      "dayLengthSeconds": 38169,
+      "readingAt": 1798827624
+    },
+    "399": {
+      "temp": 11.82,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798766033,
+      "sunset": 1798804247,
+      "dayLengthSeconds": 38214,
+      "readingAt": 1798827625
+    },
+    "400": {
+      "temp": 12.16,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798765991,
+      "sunset": 1798804247,
+      "dayLengthSeconds": 38256,
+      "readingAt": 1798827626
+    },
+    "401": {
+      "temp": 12.24,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798765915,
+      "sunset": 1798804188,
+      "dayLengthSeconds": 38273,
+      "readingAt": 1798827627
+    },
+    "402": {
+      "temp": 13.19,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798765904,
+      "sunset": 1798804232,
+      "dayLengthSeconds": 38328,
+      "readingAt": 1798827628
+    },
+    "403": {
+      "temp": 12.68,
+      "description": "clear sky",
+      "timezone": 19800,
+      "sunrise": 1798765814,
+      "sunset": 1798804203,
+      "dayLengthSeconds": 38389,
+      "readingAt": 1798827629
+    }
+  }
+}
