@@ -17,6 +17,7 @@
 //   node shared/scrapeWeather.js himachalPradeshAssembly  (68 seats, ~1.3 min)
 //   node shared/scrapeWeather.js punjabAssembly  (117 seats, ~2.2 min)
 //   node shared/scrapeWeather.js uttarakhandAssembly  (70 seats, ~1.3 min)
+//   node shared/scrapeWeather.js uttarPradeshAssembly  (403 seats, ~7.5 min)
 //
 // Keyed by `no` — the seat's official constituency number, unique and stable.
 

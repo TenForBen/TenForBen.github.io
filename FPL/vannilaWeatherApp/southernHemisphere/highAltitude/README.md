@@ -113,6 +113,7 @@ same table/card mechanism as this page:
 - [Himachal Pradesh](./assemblyWeather/himachalPradeshAssembly/README.md): 68 seats, 2022 result.
 - [Punjab](./assemblyWeather/punjabAssembly/README.md): 117 seats, 2022 result.
 - [Uttarakhand](./assemblyWeather/uttarakhandAssembly/README.md): 70 seats, 2022 result.
+- [Uttar Pradesh](./assemblyWeather/uttarPradeshAssembly/README.md): 403 seats, 2022 result.
 
 The page script, styles and weather scraper are shared, in
 `assemblyWeather/shared/`. Each state folder holds only its `seats.json`,
